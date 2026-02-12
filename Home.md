@@ -14,6 +14,34 @@ HyprVim uses Hyprland's submap system to implement vim-like modal editing global
 - **Command mode** - Window/workspace management, system control
 - **Find/Search** - Interactive search with `f`, `t`, `/`, `?`, `*`, `#`
 
+## Configuration
+
+HyprVim can be customized via `~/.config/hypr/hyprvim/settings.conf`:
+
+```bash
+## Leader key (default: SUPER)
+$HYPRVIM_LEADER = SUPER
+$HYPRVIM_ACTIVATE = ESCAPE
+
+## Prompt tool (auto-detects if empty)
+$HYPRVIM_PROMPT = wofi  # or rofi, tofi, fuzzel, dmenu
+
+## Editor for :e command
+$HYPRVIM_EDITOR = nvim  # or vim
+
+## Lock command
+$HYPRVIM_LOCK = hyprlock  # or swaylock, gtklock
+
+## Terminal
+$HYPRVIM_TERMINAL = kitty --class floating-help -e
+
+## Mark notifications (1 = enabled)
+$HYPRVIM_MARK_NOTIFY = 1
+
+## Debug mode (1 = enabled)
+$HYPRVIM_DEBUG =
+```
+
 ## Resources
 
 - **GitHub:** [HyprVim Repository](https://github.com/yourusername/hyprvim)
