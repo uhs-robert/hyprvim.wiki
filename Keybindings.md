@@ -5,61 +5,69 @@
 
 ## 📍 Navigation
 
-### Character Movement
-
-- **H** - Move left (with count)
-- **BACKSPACE** - Move left (with count)
-- **J** - Move down (with count)
-- **K** - Move up (with count)
-- **L** - Move right (with count)
-- **SHIFT+H** - Jump to line start
-- **SHIFT+L** - Jump to line end
-- **SHIFT+J** - Move down (with count)
-- **SHIFT+K** - Move up (with count)
-- **CTRL+H** - Ctrl left (with count)
-- **CTRL+J** - Ctrl down (with count)
-- **CTRL+K** - Ctrl up (with count)
-- **CTRL+L** - Ctrl right (with count)
+| Key           | Description             |
+| ------------- | ----------------------- |
+| **H**         | Move left (with count)  |
+| **BACKSPACE** | Move left (with count)  |
+| **J**         | Move down (with count)  |
+| **K**         | Move up (with count)    |
+| **L**         | Move right (with count) |
+| **SHIFT+H**   | Jump to line start      |
+| **SHIFT+L**   | Jump to line end        |
+| **SHIFT+J**   | Move down (with count)  |
+| **SHIFT+K**   | Move up (with count)    |
+| **CTRL+H**    | Ctrl left (with count)  |
+| **CTRL+J**    | Ctrl down (with count)  |
+| **CTRL+K**    | Ctrl up (with count)    |
+| **CTRL+L**    | Ctrl right (with count) |
 
 ### Text Movement
 
-- **B** - Move back word (with count)
-- **E** - Move to word end (with count)
-- **W** - Move forward word (with count)
-- **SHIFT+B** - Move back WORD (with count)
-- **SHIFT+E** - Move to WORD end (with count)
-- **SHIFT+W** - Move forward WORD (with count)
-- **SHIFT+BRACKETLEFT** - Jump to paragraph start ({)
-- **SHIFT+BRACKETRIGHT** - Jump to paragraph end (})
+| Key         | Description                    |
+| ----------- | ------------------------------ |
+| **B**       | Move back word (with count)    |
+| **E**       | Move to word end (with count)  |
+| **W**       | Move forward word (with count) |
+| **SHIFT+B** | Move back WORD (with count)    |
+| **SHIFT+E** | Move to WORD end (with count)  |
+| **SHIFT+W** | Move forward WORD (with count) |
+| **SHIFT+BRACKETLEFT**  | Jump to paragraph start ({) |
+| **SHIFT+BRACKETRIGHT** | Jump to paragraph end (})   |
 
 ### Line Movement
 
-- **SHIFT+MINUS** - Jump to first non-blank (^)
-- **SHIFT+6** - Jump to first non-blank (^)
-- **0** - Jump to line start or append digit
-- **SHIFT+4** - Jump to line end ($)
+| Key             | Description                        |
+| --------------- | ---------------------------------- |
+| **SHIFT+MINUS** | Jump to first non-blank (^)        |
+| **SHIFT+6**     | Jump to first non-blank (^)        |
+| **0**           | Jump to line start or append digit |
+| **SHIFT+4**     | Jump to line end ($)               |
 
 ### Page/Document Movement
 
-- **SHIFT+G** - Jump to document end
-- **SHIFT+GRAVE** - Jump to document end (~)
-- **CTRL+D** - Scroll down half page (with count)
-- **CTRL+F** - Scroll down full page (with count)
-- **CTRL+U** - Scroll up half page (with count)
-- **CTRL+B** - Scroll up full page (with count)
+| Key             | Description                        |
+| --------------- | ---------------------------------- |
+| **SHIFT+G**     | Jump to document end               |
+| **SHIFT+GRAVE** | Jump to document end (~)           |
+| **CTRL+D**      | Scroll down half page (with count) |
+| **CTRL+F**      | Scroll down full page (with count) |
+| **CTRL+U**      | Scroll up half page (with count)   |
+| **CTRL+B**      | Scroll up full page (with count)   |
 
 ### Go Motions (g prefix)
 
-- **E** - Move to end of previous word (ge)
-- **SHIFT+T** - Go to previous tab (gT)
-- **T** - Go to next tab (gt)
-- **G** - Go to document start (gg)
-- **SHIFT+G** - Go to document end (G)
-- **H** - Show keybindings help (gh)
-- **M** - Show marks list (gm)
-- **$HYPRVIM_LEADER+N** - Open editor with selection
+| Key                   | Description                       |
+| --------------------- | --------------------------------- |
+| **E**                 | Move to end of previous word (ge) |
+| **SHIFT+T**           | Go to previous tab (gT)           |
+| **T**                 | Go to next tab (gt)               |
+| **G**                 | Go to document start (gg)         |
+| **SHIFT+G**           | Go to document end (G)            |
+| **H**                 | Show keybindings help (gh)        |
+| **M**                 | Show marks list (gm)              |
+| **$HYPRVIM_LEADER+N** | Open editor with selection        |
 
-## 🔢 Counts
+### 🔢 Counts
 
 Type numbers before motions/operators to repeat them:
 
