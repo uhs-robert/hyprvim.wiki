@@ -1,8 +1,6 @@
+# Overview
+
 **HyprVim** is a comprehensive vim-style navigation and text editing system for Hyprland. This page documents all available keybindings and commands.
-
-> **Navigation:** [Overview](#overview) • [Navigation](#-navigation) • [Operators](#-operators) • [Visual Mode](#-visual-mode) • [Marks](#-marks) • [Registers](#-registers) • [Command Mode](#-command-mode) • [Find/Search](#-find) • [Replace](#-replace)
-
-## Overview
 
 HyprVim uses Hyprland's submap system to implement vim-like modal editing globally across all applications. Features include:
 
@@ -14,14 +12,14 @@ HyprVim uses Hyprland's submap system to implement vim-like modal editing global
 - **Command mode** - Window/workspace management, system control
 - **Find/Search** - Interactive search with `f`, `t`, `/`, `?`, `*`, `#`
 
-### Activation
+# Activation
 
 - **Default:** `SUPER + ESCAPE` enters NORMAL mode
 - **Exit:** `ESC` returns to NORMAL mode, `ALT + ESCAPE` exits vim mode entirely
 
-## 📍 Navigation
+# 📍 Navigation
 
-### Character Movement
+## Character Movement
 
 - **H** - Move left (with count)
 - **BACKSPACE** - Move left (with count)
@@ -37,7 +35,7 @@ HyprVim uses Hyprland's submap system to implement vim-like modal editing global
 - **CTRL+K** - Ctrl up (with count)
 - **CTRL+L** - Ctrl right (with count)
 
-### Text Movement
+## Text Movement
 
 - **B** - Move back word (with count)
 - **E** - Move to word end (with count)
@@ -48,14 +46,14 @@ HyprVim uses Hyprland's submap system to implement vim-like modal editing global
 - **SHIFT+BRACKETLEFT** - Jump to paragraph start ({)
 - **SHIFT+BRACKETRIGHT** - Jump to paragraph end (})
 
-### Line Movement
+## Line Movement
 
 - **SHIFT+MINUS** - Jump to first non-blank (^)
 - **SHIFT+6** - Jump to first non-blank (^)
 - **0** - Jump to line start or append digit
 - **SHIFT+4** - Jump to line end ($)
 
-### Page/Document Movement
+## Page/Document Movement
 
 - **SHIFT+G** - Jump to document end
 - **SHIFT+GRAVE** - Jump to document end (~)
@@ -64,7 +62,7 @@ HyprVim uses Hyprland's submap system to implement vim-like modal editing global
 - **CTRL+U** - Scroll up half page (with count)
 - **CTRL+B** - Scroll up full page (with count)
 
-### Go Motions (g prefix)
+## Go Motions (g prefix)
 
 - **E** - Move to end of previous word (ge)
 - **SHIFT+T** - Go to previous tab (gT)
@@ -75,7 +73,7 @@ HyprVim uses Hyprland's submap system to implement vim-like modal editing global
 - **M** - Show marks list (gm)
 - **$HYPRVIM_LEADER+N** - Open editor with selection
 
-## 🔢 Counts
+# 🔢 Counts
 
 Type numbers before motions/operators to repeat them:
 
@@ -85,26 +83,30 @@ Type numbers before motions/operators to repeat them:
 - `2dd` - Delete 2 lines
 - `4yy` - Yank 4 lines
 
-## ✂️ Operators
+# ✂️ Operators
 
-### Delete
+## Delete
 
 - **SHIFT+D** - Delete to line end
 - **SHIFT+X** - Delete char before cursor (with count)
 - **X** - Delete char under cursor (with count)
 
-### Change (Delete and enter insert)
+## Change (Delete and enter insert)
 
 - **SHIFT+C** - Change to line end
 
-### Yank (Copy)
+## Yank (Copy)
 
 - **P** - Paste after cursor
 - **SHIFT+P** - Paste before cursor
 
-### Operator + Motion
+## Operator + Motion
 
-### Text Objects
+- **D** - Delete with motion (dw dd diw)
+- **C** - Change with motion (cw cc ciw)
+- **Y** - Yank with motion (yw yy yiw)
+
+## Text Objects
 
 Text objects allow you to operate on semantic units:
 
@@ -128,12 +130,12 @@ yy      - Yank (copy) line
 yiw     - Yank inner word
 ```
 
-## ↹ Indent
+# ↹ Indent
 
 - **SHIFT+PERIOD** - Indent line (>)
 - **SHIFT+COMMA** - Unindent line (<)
 
-## 👁️ Visual Mode
+# 👁️ Visual Mode
 
 - **V** - Enter visual mode
 - **SHIFT+V** - Enter line-wise visual mode
@@ -146,11 +148,11 @@ yiw     - Yank inner word
 - Press `c` to change selection (delete and enter insert)
 - Press `ESC` to return to NORMAL mode
 
-## 📌 Marks
+# 📌 Marks
 
 Marks allow you to save and jump to specific locations across workspaces and monitors.
 
-### Mark Management
+## Mark Management
 
 - **Set mark:** `m<letter>` - Save current position (e.g., `ma`, `mb`, `m1`)
 - **Jump to mark:** `` `<letter> `` - Jump to saved position (e.g., `` `a ``, `` `b ``)
@@ -158,7 +160,7 @@ Marks allow you to save and jump to specific locations across workspaces and mon
 - **Delete mark:** `dm<letter>` - Remove specific mark (e.g., `dma`)
 - **Clear all marks:** `dm` + **Backspace** - Remove all marks
 
-### Supported Marks
+## Supported Marks
 
 - `a-z` - Lowercase letter marks
 - `A-Z` - Uppercase letter marks
@@ -176,11 +178,11 @@ dma         - Delete mark 'a'
 
 **Note:** Marks are stored in tmpfs and cleared on reboot.
 
-## 📋 Registers
+# 📋 Registers
 
 Registers provide vim-like multi-clipboard management for storing and retrieving text.
 
-### Using Registers
+## Using Registers
 
 Prefix any yank, delete, or paste operation with `"<register>`:
 
@@ -188,7 +190,7 @@ Prefix any yank, delete, or paste operation with `"<register>`:
 - `"add` - Delete line to register **a**
 - `"ap` - Paste from register **a**
 
-### Special Registers
+## Special Registers
 
 | Register | Name       | Description                                   |
 | -------- | ---------- | --------------------------------------------- |
@@ -199,7 +201,7 @@ Prefix any yank, delete, or paste operation with `"<register>`:
 | `"a-z`   | Named      | User-defined storage registers                |
 | `"1-9`   | Numbered   | Available for additional storage              |
 
-### Register Workflow Example
+## Register Workflow Example
 
 ```
 yy          - Yank line to unnamed ("") and yank (0) registers
@@ -212,7 +214,7 @@ dd          - Delete line to unnamed (""), register 0 still has yank
 
 **Note:** Registers are stored in tmpfs and cleared on reboot.
 
-## ✏️ Insert Mode
+# ✏️ Insert Mode
 
 - **I** - Insert before cursor
 - **A** - Insert after cursor
@@ -229,7 +231,7 @@ dd          - Delete line to unnamed (""), register 0 still has yank
 - Press `ESC` to return to NORMAL mode
 - All vim navigation is disabled in insert mode
 
-## 🔍 Find
+# 🔍 Find
 
 - **SLASH** - Search forward (/)
 - **SHIFT+SLASH** - Search backward (?)
@@ -244,7 +246,7 @@ dd          - Delete line to unnamed (""), register 0 still has yank
 - **SEMICOLON** - Repeat find in same direction (;)
 - **COMMA** - Repeat find in opposite direction
 
-### Interactive Find Operations
+## Interactive Find Operations
 
 - `/` - Search forward (opens input dialog)
 - `?` - Search backward (opens input dialog)
@@ -257,7 +259,7 @@ dd          - Delete line to unnamed (""), register 0 still has yank
 - `n` - Next match (in search direction)
 - `N` - Previous match (opposite direction)
 
-### Configuration
+## Configuration
 
 Set `HYPRVIM_PROMPT` environment variable to choose input tool:
 
@@ -267,11 +269,11 @@ $HYPRVIM_PROMPT = wofi  # or rofi, tofi, fuzzel, dmenu, zenity, kdialog
 
 Auto-detection order: rofi → wofi → tofi → fuzzel → dmenu → zenity → kdialog
 
-## ⌨️ Command Mode
+# ⌨️ Command Mode
 
 Command mode provides powerful window management, workspace navigation, and system control.
 
-### File Operations
+## File Operations
 
 | Command | Description                                 |
 | ------- | ------------------------------------------- |
@@ -282,7 +284,7 @@ Command mode provides powerful window management, workspace navigation, and syst
 | `:qa`   | Quit all windows in current workspace       |
 | `:qa!`  | Force quit all windows in current workspace |
 
-### Window Management
+## Window Management
 
 | Command                  | Description                            |
 | ------------------------ | -------------------------------------- |
@@ -290,7 +292,7 @@ Command mode provides powerful window management, workspace navigation, and syst
 | `:vsplit`, `:vsp`, `:vs` | Split window vertically                |
 | `:only`                  | Close all other windows (keep current) |
 
-### Window States
+## Window States
 
 | Command              | Description                  |
 | -------------------- | ---------------------------- |
@@ -300,7 +302,7 @@ Command mode provides powerful window management, workspace navigation, and syst
 | `:center`, `:c`      | Center floating window       |
 | `:pseudo`            | Toggle pseudo-tiling         |
 
-### Workspace Navigation
+## Workspace Navigation
 
 | Command        | Description                                |
 | -------------- | ------------------------------------------ |
@@ -309,7 +311,7 @@ Command mode provides powerful window management, workspace navigation, and syst
 | `:ws <num>`    | Switch to workspace number (e.g., `:ws 3`) |
 | `:move <num>`  | Move window to workspace (e.g., `:move 5`) |
 
-### System Control
+## System Control
 
 | Command         | Description            |
 | --------------- | ---------------------- |
@@ -317,27 +319,27 @@ Command mode provides powerful window management, workspace navigation, and syst
 | `:lock`         | Lock screen            |
 | `:logout`       | Exit Hyprland          |
 
-### Visual
+## Visual
 
 | Command            | Description                                       |
 | ------------------ | ------------------------------------------------- |
 | `:opacity <value>` | Set window opacity 0.0-1.0 (e.g., `:opacity 0.8`) |
 
-### App Launching
+## App Launching
 
 | Command       | Description               |
 | ------------- | ------------------------- |
 | `:e`, `:edit` | Open application launcher |
 | `:term`, `:t` | Open terminal             |
 
-### Utilities
+## Utilities
 
 | Command       | Description                              |
 | ------------- | ---------------------------------------- |
 | `:help`, `:h` | Show keybindings help                    |
 | `:%s`, `:s`   | Open native find/replace dialog (Ctrl+H) |
 
-### Command Examples
+## Command Examples
 
 ```
 :w              - Save current file
@@ -349,12 +351,12 @@ Command mode provides powerful window management, workspace navigation, and syst
 :reload         - Reload Hyprland configuration
 ```
 
-## 🔄 Replace
+# 🔄 Replace
 
 - **R** - Replace character (r<char>)
 - **SHIFT+R** - Replace forward (R)
 
-### Replace Operations
+## Replace Operations
 
 | Key        | Description                                             |
 | ---------- | ------------------------------------------------------- |
@@ -362,7 +364,7 @@ Command mode provides powerful window management, workspace navigation, and syst
 | `5r<char>` | Replace 5 characters with same character (prompts once) |
 | `R`        | Replace forward with string (prompts for text)          |
 
-### Examples
+## Examples
 
 ```
 rx              - Replace current character with 'x'
@@ -370,11 +372,11 @@ rx              - Replace current character with 'x'
 R → "hello"     - Replace next 5 characters with "hello"
 ```
 
-## ✏️ Full Editor Access
+# ✏️ Full Editor Access
 
 - **$HYPRVIM_LEADER+N** - Open editor with selection
 
-### Opening Full Vim/Neovim
+## Opening Full Vim/Neovim
 
 Opens vim/nvim in a floating window for advanced editing:
 
@@ -383,7 +385,7 @@ Opens vim/nvim in a floating window for advanced editing:
 - On save (`:w`), pastes content back to focused window
 - Perfect for complex form fields, multi-line edits, or syntax highlighting
 
-### Configuration
+## Configuration
 
 ```bash
 $HYPRVIM_EDITOR = nvim  # or vim
@@ -394,14 +396,14 @@ $HYPRVIM_EDITOR = nvim  # or vim
 - `--ask-ext` - Prompt for file extension (enables syntax highlighting)
 - `--keystroke-mode` - For terminals that don't accept clipboard paste
 
-## ↩️ Undo/Redo
+# ↩️ Undo/Redo
 
 - **U** - Undo
 - **CTRL+R** - Redo
 
 **Note:** Undo/redo depends on application support for Ctrl+Z / Ctrl+Y.
 
-## 🚪 Exiting
+# 🚪 Exiting
 
 | Key                     | Description                                     |
 | ----------------------- | ----------------------------------------------- |
@@ -409,9 +411,9 @@ $HYPRVIM_EDITOR = nvim  # or vim
 | `$HYPRVIM_LEADER + ESC` | Exit vim mode entirely (back to Hyprland)       |
 | `ALT + ESC`             | Emergency exit (panic button, always available) |
 
-## 💡 Tips & Tricks
+# 💡 Tips & Tricks
 
-### Combining Features
+## Combining Features
 
 - **Counts + Motions:** `5j`, `3w`, `10k`
 - **Counts + Operators:** `3dd` (delete 3 lines), `5yy` (yank 5 lines)
@@ -420,7 +422,7 @@ $HYPRVIM_EDITOR = nvim  # or vim
 - **Registers + Operations:** `"ayy` (yank to register a), `"ap` (paste from register a)
 - **Marks + Navigation:** `ma` (set mark), `` `a `` (jump to mark)
 
-### Common Workflows
+## Common Workflows
 
 **Editing with registers:**
 
@@ -448,7 +450,7 @@ ma          - Mark current position as 'a'
 :opacity 0.9 - Add transparency
 ```
 
-### Advanced Features
+## Advanced Features
 
 - **Marks work across workspaces and monitors** - Set a mark in one workspace, jump to it from another
 - **Register 0 preserves yanks** - Yank text, delete something, paste the yank with `"0p`
@@ -483,7 +485,7 @@ $HYPRVIM_MARK_NOTIFY = 1
 $HYPRVIM_DEBUG =
 ```
 
-## Resources
+# Resources
 
 - **GitHub:** [HyprVim Repository](https://github.com/yourusername/hyprvim)
 - **Help Viewer:** Press `gh` in NORMAL mode or use `:help` in command mode
