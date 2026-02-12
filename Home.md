@@ -4,7 +4,7 @@
 
 HyprVim uses Hyprland's submap system to implement vim-like modal editing globally across all applications. 
 
-## Features include:
+## Features
 
 - **Modal navigation** - NORMAL, INSERT, VISUAL, V-LINE modes
 - **Count support** - Repeat motions/operators (e.g., `5j`, `3dw`)
