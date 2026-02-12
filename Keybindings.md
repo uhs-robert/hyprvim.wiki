@@ -81,21 +81,26 @@ Type numbers before motions/operators to repeat them:
 
 ### Delete
 
-- **SHIFT+D** - Delete to line end
-- **SHIFT+X** - Delete char before cursor (with count)
-- **X** - Delete char under cursor (with count)
+| Key | Description |
+|-----|-------------|
+| **SHIFT+D** | Delete to line end |
+| **SHIFT+X** | Delete char before cursor (with count) |
+| **X** | Delete char under cursor (with count) |
 
 ### Change (Delete and enter insert)
 
-- **SHIFT+C** - Change to line end
+| Key | Description |
+|-----|-------------|
+| **SHIFT+C** | Change to line end |
 
 ### Yank (Copy)
 
-- **P** - Paste after cursor
-- **SHIFT+P** - Paste before cursor
+| Key | Description |
+|-----|-------------|
+| **P** | Paste after cursor |
+| **SHIFT+P** | Paste before cursor |
 
 ### Operator + Motion
-
 - **D** - Delete with motion (dw dd diw)
 - **C** - Change with motion (cw cc ciw)
 - **Y** - Yank with motion (yw yy yiw)
