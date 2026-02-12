@@ -1,4 +1,4 @@
-# Keybindings
+## Activation / Exit
 
 - **Default:** `SUPER + ESCAPE` enters NORMAL mode
 - **Exit:** `ESC` returns to NORMAL mode, `ALT + ESCAPE` exits vim mode entirely
