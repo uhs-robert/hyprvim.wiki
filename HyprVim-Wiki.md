@@ -1,5 +1,3 @@
-# HyprVim Keybindings Reference
-
 **HyprVim** is a comprehensive vim-style navigation and text editing system for Hyprland. This page documents all available keybindings and commands.
 
 > **Navigation:** [Overview](#overview) • [Navigation](#-navigation) • [Operators](#-operators) • [Visual Mode](#-visual-mode) • [Marks](#-marks) • [Registers](#-registers) • [Command Mode](#-command-mode) • [Find/Search](#-find) • [Replace](#-replace)
