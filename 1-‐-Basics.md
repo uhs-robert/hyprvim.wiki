@@ -139,4 +139,4 @@ yiw     - Yank inner word
 
 ---
 
-<div align=right><a href="https://github.com/uhs-robert/hyprvim/wiki/2---Modes/"><i>>> Next: Go to Modes</i></a></div>
+<div align=right><a href="https://github.com/uhs-robert/hyprvim/wiki/2-%E2%80%90-Modes"><i>>> Next: Go to Modes</i></a></div>
