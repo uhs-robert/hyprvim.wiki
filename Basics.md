@@ -69,6 +69,7 @@ Basic commands required for Vim movement, navigation, operators, counts, and tex
 | `SHIFT+G` | Go to document end (G)            |
 | `H`       | Show keybindings help (gh)        |
 | `M`       | Show marks list (gm)              |
+| `S`       | Surround text with character(s) (gs)              |
 | `N`       | Edit selected text in Vim/Nvim, start in NORMAL mode (gn)              |
 | `I`       | Edit selected text in Vim/Nvim, start in INSERT mode (gm)              |
 
@@ -126,16 +127,18 @@ Text objects allow you to operate on semantic units:
 **Example usage:**
 
 ```text
-dw      - Delete word (from cursor to end)
-3dw     - Delete 3 words
-dd      - Delete line
-d$      - Delete to end of line
-diw     - Delete inner word (entire word under cursor)
-daw     - Delete around word (word + whitespace)
-ciw     - Change inner word (delete and enter insert)
-caw     - Change around word
-yy      - Yank (copy) line
-yiw     - Yank inner word
+dw          - Delete word (from cursor to end)
+3dw         - Delete 3 words
+dd          - Delete line
+d$          - Delete to end of line
+diw         - Delete inner word (entire word under cursor)
+daw         - Delete around word (word + whitespace)
+ciw         - Change inner word (delete and enter insert)
+caw         - Change around word
+yy          - Yank (copy) line
+yiw         - Yank inner word
+gs{         - Surround highlighted word in character(s) (e.g., {word})
+gs<div>     - Surround highlighted word in html/xml (.e.g, <div>word</div>)
 ```
 
 ## 📄 Common Edit Actions
