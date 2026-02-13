@@ -1,5 +1,5 @@
 <div align=center>
-  <a href="https://github.com/uhs-robert/hyprvim/wiki/Home">Getting Started</a>
+  <a href="https://github.com/uhs-robert/hyprvim/wiki/Home">Home</a>
    |
   <a href="https://github.com/uhs-robert/hyprvim/wiki/Configuration">Configuration</a>
    |
