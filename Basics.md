@@ -1,9 +1,11 @@
 Basic commands required for Vim movement, navigation, operators, counts, and text editing.
 
-## 💻️ Enter / Exit Vim Mode
+## 💻️ Enter Vim Mode
 
-- **Default:** Entry keybind is `SUPER + ESCAPE` to enter NORMAL mode
-- **Exit:** `ESC` returns to NORMAL mode. The entry keybind or `ALT + ESCAPE` will exit Vim mode
+**Default:** Entry keybind is `SUPER + ESCAPE` to enter NORMAL mode.
+
+> [!IMPORTANT]
+> This can be customized in your `settings.conf` per [Configuration](Basics#-configuration).
 
 ## 📍 Navigation
 
