@@ -55,7 +55,7 @@ $HYPRVIM_DEBUG =
 ```
 
 > [!NOTE]
-> For further customization, see extras: [waybar hyprsubmap indicator](./extras/waybar) [keyboard-driven mouse control](./extras/wl-kbptr/README.md), [web browser Vim navigation](./extras/vimium/README.md), and [even more](./extras).
+> For further customization, see extras: [waybar hyprsubmap indicator](https://github.com/uhs-robert/hyprvim/tree/main/extras/waybar) [keyboard-driven mouse control](https://github.com/uhs-robert/hyprvim/tree/main/extras/wl-kbptr), [other hyprland submaps](https://github.com/uhs-robert/hyprvim/tree/main/extras/hyprland-basics) [web browser Vim navigation](https://github.com/uhs-robert/hyprvim/tree/main/extras/vimium), and [even more](https://github.com/uhs-robert/hyprvim/tree/main/extras).
 
 ## Resources
 
