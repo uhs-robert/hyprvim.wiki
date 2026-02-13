@@ -1,0 +1,152 @@
+## ⚡️ Quick Navigation
+
+**Basics:** [Activation](#activation) • [Navigation](#-navigation) • [Counts](#-counts) • [Operators](#-operators) • [Exiting](#-exiting)
+
+**Actions:** [Undo/Redo](#-undoredo) • [Find](#-find) • [Replace](#-replace) • [Indent](#-indent)
+
+**Modes:** [Visual Mode](#-visual-mode) • [Insert Mode](#-insert-mode) • [Command Mode](#-command-mode)
+
+**Advanced:** [Marks](#-marks) • [Registers](#-registers) • [Full Editor Anywhere](#-full-editor-access) • [Tips & Tricks](#-tips--tricks) • [Configuration](#configuration)
+
+## 💻️ Activation / Exit
+
+- **Default:** `SUPER + ESCAPE` enters NORMAL mode
+- **Exit:** `ESC` returns to NORMAL mode, `ALT + ESCAPE` exits vim mode entirely
+
+## 📍 Navigation
+
+| Key           | Description             |
+| ------------- | ----------------------- |
+| **H**         | Move left (with count)  |
+| **BACKSPACE** | Move left (with count)  |
+| **J**         | Move down (with count)  |
+| **K**         | Move up (with count)    |
+| **L**         | Move right (with count) |
+| **SHIFT+H**   | Jump to line start      |
+| **SHIFT+L**   | Jump to line end        |
+| **SHIFT+J**   | Move down (with count)  |
+| **SHIFT+K**   | Move up (with count)    |
+| **CTRL+H**    | Ctrl left (with count)  |
+| **CTRL+J**    | Ctrl down (with count)  |
+| **CTRL+K**    | Ctrl up (with count)    |
+| **CTRL+L**    | Ctrl right (with count) |
+
+### Text Movement
+
+| Key                    | Description                    |
+| ---------------------- | ------------------------------ |
+| **B**                  | Move back word (with count)    |
+| **E**                  | Move to word end (with count)  |
+| **W**                  | Move forward word (with count) |
+| **SHIFT+B**            | Move back WORD (with count)    |
+| **SHIFT+E**            | Move to WORD end (with count)  |
+| **SHIFT+W**            | Move forward WORD (with count) |
+| **SHIFT+BRACKETLEFT**  | Jump to paragraph start ({)    |
+| **SHIFT+BRACKETRIGHT** | Jump to paragraph end (})      |
+
+### Line Movement
+
+| Key             | Description                        |
+| --------------- | ---------------------------------- |
+| **SHIFT+MINUS** | Jump to first non-blank (^)        |
+| **SHIFT+6**     | Jump to first non-blank (^)        |
+| **0**           | Jump to line start or append digit |
+| **SHIFT+4**     | Jump to line end ($)               |
+
+### Page/Document Movement
+
+| Key             | Description                        |
+| --------------- | ---------------------------------- |
+| **SHIFT+G**     | Jump to document end               |
+| **SHIFT+GRAVE** | Jump to document end (~)           |
+| **CTRL+D**      | Scroll down half page (with count) |
+| **CTRL+F**      | Scroll down full page (with count) |
+| **CTRL+U**      | Scroll up half page (with count)   |
+| **CTRL+B**      | Scroll up full page (with count)   |
+
+### Go Motions (g prefix)
+
+| Key         | Description                       |
+| ----------- | --------------------------------- |
+| **E**       | Move to end of previous word (ge) |
+| **SHIFT+T** | Go to previous tab (gT)           |
+| **T**       | Go to next tab (gt)               |
+| **G**       | Go to document start (gg)         |
+| **SHIFT+G** | Go to document end (G)            |
+| **H**       | Show keybindings help (gh)        |
+| **M**       | Show marks list (gm)              |
+
+### 🔢 Counts
+
+Type numbers before motions/operators to repeat them:
+
+- `5j` - Move down 5 lines
+- `3dw` - Delete 3 words
+- `10w` - Move forward 10 words
+- `2dd` - Delete 2 lines
+- `4yy` - Yank 4 lines
+
+## ✂️ Operators
+
+### Delete
+
+| Key         | Description                            |
+| ----------- | -------------------------------------- |
+| **SHIFT+D** | Delete to line end                     |
+| **SHIFT+X** | Delete char before cursor (with count) |
+| **X**       | Delete char under cursor (with count)  |
+
+### Change (Delete and enter insert)
+
+| Key         | Description        |
+| ----------- | ------------------ |
+| **SHIFT+C** | Change to line end |
+
+### Yank (Copy)
+
+| Key         | Description         |
+| ----------- | ------------------- |
+| **P**       | Paste after cursor  |
+| **SHIFT+P** | Paste before cursor |
+
+### Operator + Motion
+
+- **D** - Delete with motion (dw dd diw)
+- **C** - Change with motion (cw cc ciw)
+- **Y** - Yank with motion (yw yy yiw)
+
+### Text Objects
+
+Text objects allow you to operate on semantic units:
+
+- `iw` - **Inner word** (word without surrounding whitespace)
+- `aw` - **Around word** (word with surrounding whitespace)
+- `ip` - **Inner paragraph** (paragraph without blank lines)
+- `ap` - **Around paragraph** (paragraph with blank lines)
+
+**Example usage:**
+
+```text
+dw      - Delete word (from cursor to end)
+3dw     - Delete 3 words
+dd      - Delete line
+d$      - Delete to end of line
+diw     - Delete inner word (entire word under cursor)
+daw     - Delete around word (word + whitespace)
+ciw     - Change inner word (delete and enter insert)
+caw     - Change around word
+yy      - Yank (copy) line
+yiw     - Yank inner word
+```
+
+## 🚪 Exiting
+
+| Key                     | Description                                     |
+| ----------------------- | ----------------------------------------------- |
+| `ESC`                   | Return to NORMAL mode from any mode             |
+| `$HYPRVIM_LEADER + ESC` | Exit vim mode entirely (back to Hyprland)       |
+| `ALT + ESC`             | Emergency exit (panic button, always available) |
+
+---
+
+[See Actions for next part](https://github.com/uhs-robert/hyprvim/wiki/Actions)
