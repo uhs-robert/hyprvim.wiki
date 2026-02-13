@@ -5,14 +5,21 @@
 HyprVim uses Hyprland's submap system to implement vim-like modal editing globally across all applications. 
 
 ## Features
+- **🚦 Vim Modes** - NORMAL, INSERT, VISUAL, V-LINE, and COMMAND modes
+- **🧭 Navigation** - Character (`hjkl`), word (`w/b/e`), line (`0/$`), paragraph (`{}`), page (`Ctrl+d/u`), document (`gg/G`)
+- **✂️ Operators** - Delete (`d`), change (`c`), yank (`y`) with motion and text object support
+- **📝 Text Objects** - Inner/around word (`iw/aw`), inner/around paragraph (`ip/ap`)
+- **🔢 Count Support** - Repeat any motion or operator (e.g., `5j`, `3dw`, `2yy`)
+- **📌 Marks** - Save and jump to positions across workspaces/monitors (`m{mark}`, `` `{mark} ``)
+- **📋 Registers** - Multi-clipboard with named (`"a-z`) and special registers (`"0`, `"_`, `"/`)
+- **🔍 Find/Search** - Interactive search (`/`, `?`, `f`, `t`, `*`, `#`) with next/previous (`n/N`)
+- **🔄 Replace** - Character (`r`) and string replacement (`R`)
+- **↩️ Undo/Redo** - Standard undo/redo (`u`, `Ctrl+r`)
+- **⌨️ Command Mode** - Execute commands (`:w`, `:q`, `:split`, `:float`, `:workspace`, `:reload`, etc.)
+- **Open Vim/Nvim Anywhere** - Press `$HYPRVIM_LEADER + N` to open selected text in Vim/Nvim for complex editing. Save/close to paste.
 
-- **Modal navigation** - NORMAL, INSERT, VISUAL, V-LINE modes
-- **Count support** - Repeat motions/operators (e.g., `5j`, `3dw`)
-- **Text objects** - `iw`, `aw`, `ip`, `ap`
-- **Marks** - Jump between locations across workspaces
-- **Registers** - Multi-clipboard management
-- **Command mode** - Window/workspace management, system control
-- **Find/Search** - Interactive search with `f`, `t`, `/`, `?`, `*`, `#`
+> [!WARNING]
+> Just like real Vim, you also need to know how to exit HyprVim: press `$HYPRVIM_LEADER + ESC` or `ALT+ESC`
 
 ## Configuration
 
