@@ -1,4 +1,4 @@
-Basic commands required for Vim movement, navigation, and text editing.
+Basic commands required for Vim movement, navigation, operators, counts, and text editing.
 
 ## 💻️ Enter / Exit Vim Mode
 
