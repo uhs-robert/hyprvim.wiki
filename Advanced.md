@@ -4,13 +4,13 @@ Marks allow you to save and jump to specific locations across workspaces and mon
 
 ### Mark Management
 
-| Key   | Description |
-|--------------- | --------------- |
-| `m<letter>`   | Save current position (e.g., `ma`, `mb`, `m1`)   |
-| `` `<letter> ``   | Jump to a makr (e.g., `` `a ``, `` `b ``)|
-| `gm`   | List all saved marks |
-| `dm<letter>`   | Delete mark (e.g., `dma`)   |
-| `dm+backspace`   | Clear all marks   |
+| Key             | Description                                    |
+| --------------- | ---------------------------------------------- |
+| `m<letter>`     | Save current position (e.g., `ma`, `mb`, `m1`) |
+| `` `<letter> `` | Jump to a makr (e.g., `` `a ``, `` `b ``)      |
+| `gm`            | List all saved marks                           |
+| `dm<letter>`    | Delete mark (e.g., `dma`)                      |
+| `dm+backspace`  | Clear all marks                                |
 
 ### Supported Marks
 
@@ -20,7 +20,7 @@ Marks allow you to save and jump to specific locations across workspaces and mon
 
 **Example workflow:**
 
-```
+```text
 ma          - Set mark 'a' at current location
 (navigate elsewhere, switch workspaces)
 `a          - Jump back to mark 'a'
@@ -37,11 +37,11 @@ Registers provide vim-like multi-clipboard management for storing and retrieving
 
 ### Using Registers
 
-| Key | Description |
-| -------------- | --------------- |
-|`"ayy`|Yank current line to register **a**|
-|`"add`|Delete line to register **a**|
-|`"ap`|Paste from register **a** |
+| Key    | Description                         |
+| ------ | ----------------------------------- |
+| `"ayy` | Yank current line to register **a** |
+| `"add` | Delete line to register **a**       |
+| `"ap`  | Paste from register **a**           |
 
 Prefix any yank, delete, or paste operation with `"<register>`:
 
@@ -75,10 +75,10 @@ Sometimes the Vim-mode layer just doesn't cut it, for when you need macros and t
 
 Select any text and then activate this keybind to send the text to Vim/Nvim. From there, make your edits. Save and close to paste back.
 
-| Key | Description |
-| -------------- | --------------- |
-|`$HYPRVIM_LEADER+N` or `gn`|Open editor with selection in NORMAL mode|
-|`$HYPRVIM_LEADER+I` or `gi`|Open editor with selection in INSERT mode|
+| Key                         | Description                               |
+| --------------------------- | ----------------------------------------- |
+| `$HYPRVIM_LEADER+N` or `gn` | Open editor with selection in NORMAL mode |
+| `$HYPRVIM_LEADER+I` or `gi` | Open editor with selection in INSERT mode |
 
 ### Opening Full Vim/Neovim
 
@@ -95,7 +95,7 @@ Opens Vim/Nvim in a floating window. How it works:
 $HYPRVIM_EDITOR = nvim  # or vim
 ```
 
-### Flags:
+### Flags
 
 You can manually invoke this script outside of HyprVim. See [hyprland basics for quick access to hyprvim scripts](https://github.com/uhs-robert/hyprvim/tree/main/extras/hyprland-basics)
 
