@@ -1,4 +1,4 @@
-Covers each mode aside from NORMAL.
+HyprVim includes many modes from Vim. The goal is to be as faithful as possible, but some conveniences were added for a better desktop navigation experience.
 
 ## ⌨️ Command Mode
 
