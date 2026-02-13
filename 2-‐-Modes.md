@@ -1,4 +1,4 @@
-HyprVim includes many modes from Vim. The goal is to be as faithful as possible, but some conveniences were added for a better desktop navigation experience.
+HyprVim includes many modes from Vim. The goal is to be as faithful as possible for muscle memory from Vim to carry over. But some Hyprland and Desktop-specific conveniences were added for a better experience.
 
 ## ⌨️ Command Mode
 
