@@ -174,7 +174,14 @@ rx              - Replace current character with 'x'
 R → "hello"     - Replace next 5 characters with "hello"
 ```
 
-### Surround
+### Indent
+
+| Key            | Description       |
+| -------------- | ----------------- |
+| `SHIFT+PERIOD` | Indent line (>)   |
+| `SHIFT+COMMA`  | Unindent line (<) |
+
+## 🔁 Surround
 
 Wrap text with character pairs from normal or visual mode.
 
@@ -182,7 +189,7 @@ Wrap text with character pairs from normal or visual mode.
 | ----  | --------------------------------   |
 | `gs`  | Surround word (normal/visual mode) |
 
-#### Surround Operations
+### Surround Operations
 
 The surround feature supports:
 
@@ -191,7 +198,7 @@ The surround feature supports:
 - **HTML/XML tags**: Auto-closes tags like `<div>text</div>`
 - **Custom text**: Any character sequence
 
-#### Surround Examples
+### Surround Examples
 
 ```text
 gs → (           - Surround word with (word)
@@ -204,13 +211,6 @@ Visual mode:
 viwS → "         - Select word, surround with "word"
 vjjS → <p>       - Select 3 lines, surround with <p>lines</p>
 ```
-
-### Indent
-
-| Key            | Description       |
-| -------------- | ----------------- |
-| `SHIFT+PERIOD` | Indent line (>)   |
-| `SHIFT+COMMA`  | Unindent line (<) |
 
 ## 🔍 Find
 
