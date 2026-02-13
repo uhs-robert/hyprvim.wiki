@@ -5,7 +5,7 @@ Basic commands required for Vim movement, navigation, operators, counts, and tex
 **Default:** Entry keybind is `SUPER + ESCAPE` to enter NORMAL mode.
 
 > [!IMPORTANT]
-> This can be customized in your `settings.conf` per [Configuration](Home#-configuration).
+> This can be customized in your `settings.conf` per [Configuration](Home#configuration).
 
 ## 📍 Navigation
 
