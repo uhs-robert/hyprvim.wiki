@@ -120,5 +120,5 @@ Command mode provides powerful window management, workspace navigation, and syst
 ```
 
 <!-- Page Nav -->
-<div align=right><a href="https://github.com/uhs-robert/hyprvim/wiki/Advanced"><i><b>>> Next:Go to Advanced</b></i></a></div>
+<div align=right><a href="https://github.com/uhs-robert/hyprvim/wiki/Advanced"><i><b>>> Next: Go to Advanced</b></i></a></div>
 <!-- Page Nav -->
