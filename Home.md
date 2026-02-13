@@ -28,7 +28,7 @@ This Wiki documents configuration as well as all available keybindings and comma
 HyprVim can be customized via `~/.config/hypr/hyprvim/settings.conf`:
 
 > [!TIP]
-> Copy the `./settings.conf.example` and rename it to get started quickly.
+> Copy the [./settings.conf.example](https://github.com/uhs-robert/hyprvim/blob/main/settings.conf.example) and rename it to get started quickly. All configuration operations are explained in that file. Here is a brief overview:
 
 ```bash
 ## Leader key (default: SUPER)
