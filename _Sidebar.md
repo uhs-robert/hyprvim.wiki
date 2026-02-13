@@ -4,7 +4,15 @@
 
 ## Basics / Edits
 
-### [[Basics]]
+### [Enter Vim Mode](Basics)
+
+### [Navigation](Basics)
+
+### [Counts](Basics)
+
+### [Operators](Basics)
+
+### [Exit Vim Mode](Basics#-exiting)
 
 ## Modes
 
