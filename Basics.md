@@ -69,6 +69,8 @@ Basic commands required for Vim movement, navigation, operators, counts, and tex
 | `SHIFT+G` | Go to document end (G)            |
 | `H`       | Show keybindings help (gh)        |
 | `M`       | Show marks list (gm)              |
+| `N`       | Edit selected text in Vim/Nvim, start in NORMAL mode (gn)              |
+| `I`       | Edit selected text in Vim/Nvim, start in INSERT mode (gm)              |
 
 ## 🔢 Counts
 
