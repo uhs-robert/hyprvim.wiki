@@ -1,7 +1,10 @@
 ## Getting Started
-[Overview and Features](#)
+
+### [Features and Configuration](#)
 
 ## Basics / Edits
+
+### [[Basics]]
 
 ## Modes
 
