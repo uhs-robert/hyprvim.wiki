@@ -1,3 +1,11 @@
+There are a lot of tips we can offer here. If you've already read everything else in the Wiki, then the next best place to go is to [check out the extras](https://github.com/uhs-robert/hyprvim/tree/main/extras).
+
+Specifically, start with [Hyprland Basics](https://github.com/uhs-robert/hyprvim/tree/main/extras/hyprland-basics), which covers **how to use these keybinds outside of vim-mode**. Some keybinds I would recommend grabbing are: "Set Mark", "Jump Mark", "Open Vim Anywhere", and "Open Command Mode". I personally like to have these available at all times. 
+
+The extras also include Submaps for "Resize", "Move", and even [keyboard-driven mouse movement](https://github.com/uhs-robert/hyprvim/tree/main/extras/wl-kbptr). There's a lot to learn from another configuration setup, even if you already have many of these things.
+
+Back to vim-mode, here are some tips and tricks if you're feeling stuck...
+
 ## Combining Features
 
 - **Counts + Motions:** `5j`, `3w`, `10k`
