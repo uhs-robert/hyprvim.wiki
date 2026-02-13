@@ -31,9 +31,17 @@ $HYPRVIM_DEBUG =
 
 ## Advanced
 
-You can customize even more in the Extras!
+You can customize even more in [the extras](https://github.com/uhs-robert/hyprvim/tree/main/extras):
 
 > [!NOTE]
-> See extras: [waybar hyprsubmap indicator](https://github.com/uhs-robert/hyprvim/tree/main/extras/waybar), [keyboard-driven mouse control](https://github.com/uhs-robert/hyprvim/tree/main/extras/wl-kbptr), [other hyprland submaps](https://github.com/uhs-robert/hyprvim/tree/main/extras/hyprland-basics), [web browser Vim navigation](https://github.com/uhs-robert/hyprvim/tree/main/extras/vimium), and [even more](https://github.com/uhs-robert/hyprvim/tree/main/extras).
+> [Waybar Hyprsubmap Indicator](https://github.com/uhs-robert/hyprvim/tree/main/extras/waybar)
+>
+> [Keyboard-driven Mouse Control](https://github.com/uhs-robert/hyprvim/tree/main/extras/wl-kbptr)
+>
+> [Other Hyprland Submaps](https://github.com/uhs-robert/hyprvim/tree/main/extras/hyprland-basics)
+>
+> [Web Browser Vim Navigation](https://github.com/uhs-robert/hyprvim/tree/main/extras/vimium)
+>
+> And more...
 
 <div align=right><a href="https://github.com/uhs-robert/hyprvim/wiki/Basics"><i>>> Next: Go to Basics</i></a></div>
