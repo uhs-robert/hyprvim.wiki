@@ -29,4 +29,4 @@ This Wiki documents how to use HyprVim, configuration, all available keybindings
 - **Help Viewer:** Press `gh` in NORMAL mode or use `:help` in command mode
 - **Issues:** Report bugs or request features on GitHub
 
-<div align=right><a href="https://github.com/uhs-robert/hyprvim/wiki/Basics"><i>>> Next: Go to Basics</i></a></div>
+<div align=right><a href="https://github.com/uhs-robert/hyprvim/wiki/Configuration"><i>>> Next: Go to Configuration</i></a></div>
