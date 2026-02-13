@@ -12,9 +12,7 @@
 
 ### [Operators](Basics)
 
-### [Exit Vim Mode](https://github.com/uhs-robert/hyprvim/wiki/Basics#-exiting)
-
-<a href="https://github.com/uhs-robert/hyprvim/wiki/Basics#-exiting">Test</a>
+### [Exit Vim Mode](Basics#-exiting)
 
 ## Modes
 
