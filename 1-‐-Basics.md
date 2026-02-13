@@ -1,3 +1,5 @@
+Covers basic commands for vim movement, navigation, and text editing.
+
 ## 💻️ Activation / Exit
 
 - **Default:** `SUPER + ESCAPE` enters NORMAL mode
