@@ -1,39 +1,20 @@
-## Getting Started
-
-- #### [HyprVim Configuration](Home)
-
-## Basics / Edits
-
-- #### [Enter Vim Mode](Basics)
-
-- #### [Navigation](Basics#-navigation)
-
-- #### [Counts](Basics#-counts)
-
-- #### [Operators](Basics#%EF%B8%8F-operators)
-
-- #### [Common Edit Actions](Basics#-common-edit-actions)
-
-- #### [Find](Basics#-find)
-
-- #### [Exit Vim Mode](Basics#-exiting)
-
-### Modes
-
-- #### [Visual Mode](Modes)
-
-- #### [Insert Mode](Modes#%EF%B8%8F-insert-mode)
-
-- #### [Command Mode](Modes#%EF%B8%8F-command-mode)
-
-## Advanced
-
-- #### [Marks](Advanced)
-
-- #### [Registers](Advanced#-registers)
-
-- #### [Edit Text in Vim/Nvim](Advanced#%EF%B8%8F-edit-text-in-vimnvim)
-
-## Tips & Tricks
-
-- #### [Example Usage](Tips-and-Tricks)
+- **[[Home]]**
+- **[HyprVim Configuration](Configuration)**
+- **[[Basics]]**
+  - _[Enter Vim Mode](Basics)_
+  - _[Navigation](Basics#-navigation)_
+  - _[Counts](Basics#-counts)_
+  - _[Operators](Basics#%EF%B8%8F-operators)_
+  - _[Common Edit Actions](Basics#-common-edit-actions)_
+  - _[Find](Basics#-find)_
+  - _[Exit Vim Mode](Basics#-exiting)_
+- **[[Modes]]**
+  - _[Visual Mode](Modes)_
+  - _[Insert Mode](Modes#%EF%B8%8F-insert-mode)_
+  - _[Command Mode](Modes#%EF%B8%8F-command-mode)_
+- **[[Advanced]]**
+  - _[Marks](Advanced)_
+  - _[Registers](Advanced#-registers)_
+  - _[Edit Text in Vim/Nvim](Advanced#%EF%B8%8F-edit-text-in-vimnvim)_
+- **[Tips & Tricks](Tips-and-Tricks)**
+  - _[Example Usage](Tips-and-Tricks)_
