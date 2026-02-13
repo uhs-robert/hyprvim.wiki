@@ -178,10 +178,9 @@ R → "hello"     - Replace next 5 characters with "hello"
 
 Wrap text with character pairs from normal or visual mode.
 
-| Key  | Description                      |
-| ---- | -------------------------------- |
-| `gs` | Surround word (normal mode)      |
-| `S`  | Surround selection (visual mode) |
+| Key   | Description                        |
+| ----  | --------------------------------   |
+| `gs`  | Surround word (normal/visual mode) |
 
 #### Surround Operations
 
