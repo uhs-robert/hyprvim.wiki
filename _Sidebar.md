@@ -1,5 +1,5 @@
 - **[[Home]]**
-- **[HyprVim Configuration](Configuration)**
+- **[[Configuration]]**
 - **[[Basics]]**
   - [Enter Vim Mode](Basics)
   - [Navigation](Basics#-navigation)
