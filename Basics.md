@@ -208,8 +208,8 @@ gs → <div>       - Surround word with <div>word</div>
 gs → **          - Surround word with **word**
 
 Visual mode:
-viwS → "         - Select word, surround with "word"
-vjjS → <p>       - Select 3 lines, surround with <p>lines</p>
+viwgs → "         - Select word, surround with "word"
+vjjgs → <p>       - Select 3 lines, surround with <p>lines</p>
 ```
 
 ## 🔍 Find
