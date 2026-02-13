@@ -23,9 +23,6 @@ HyprVim includes many modes from Vim. The goal is to be as faithful as possible 
 | **A**       | Insert after cursor  |
 | **SHIFT+A** | Insert at line end   |
 | **SHIFT+I** | Insert at line start |
-
-| Key              | Description                   |
-| ---------------- | ----------------------------- |
 | **O**            | Open line below               |
 | **SHIFT+O**      | Open line above               |
 | **CTRL+O**       | Open line below (Shift+Enter) |
