@@ -58,4 +58,3 @@ Forgot the keybind for split, float, center? No problem. You can even set opacit
 - **Marks work across workspaces and monitors** - Set a mark in one workspace, jump to it from another
 - **Register 0 preserves yanks** - Yank text, delete something, paste the yank with `"0p`
 - **Black hole register** - Delete without affecting clipboard using `"_d`
-- **Use HyprVim in your own keymaps** - You can [use the scripts outside of HyprVim](https://github.com/uhs-robert/hyprvim/tree/main/extras/hyprland-basics)
