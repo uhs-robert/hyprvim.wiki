@@ -1,6 +1,6 @@
 ## Getting Started
 
-### [HyprVim Configuration](#configuration)
+### [HyprVim Configuration](Home)
 
 ## Basics / Edits
 
