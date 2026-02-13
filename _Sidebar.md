@@ -4,7 +4,7 @@
 
 ## Basics / Edits
 
-### [Enter Vim Mode](Basics)
+### [Enter Vim Mode](Basics#-exiting)
 
 ### [Navigation](Basics)
 
