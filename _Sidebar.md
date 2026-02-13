@@ -14,6 +14,8 @@
 
 ### [Exit Vim Mode](https://github.com/uhs-robert/hyprvim/wiki/Basics#-exiting)
 
+<a href="https://github.com/uhs-robert/hyprvim/wiki/Basics#-exiting">Test</a>
+
 ## Modes
 
 ## Advanced
