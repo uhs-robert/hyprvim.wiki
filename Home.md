@@ -18,6 +18,9 @@ HyprVim uses Hyprland's submap system to implement vim-like modal editing global
 
 HyprVim can be customized via `~/.config/hypr/hyprvim/settings.conf`:
 
+> [!TIP]
+> Copy the `./settings.conf.example` and rename it to get started quickly.
+
 ```bash
 ## Leader key (default: SUPER)
 $HYPRVIM_LEADER = SUPER
