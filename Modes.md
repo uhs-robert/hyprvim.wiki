@@ -23,7 +23,7 @@ But some Hyprland and Desktop-specific conveniences were added for a better expe
 > [!NOTE]
 > `gs` surrounds the selected text with character(s)
 >
-> `gn` and `gi` send the selected text to Vim/Nvim in NORMAL or INSERT mode.
+> `gn` and `gi` sends the selected text to Vim/Nvim for editing in NORMAL or INSERT mode, respectively
 
 ## ✏️ Insert Mode
 
