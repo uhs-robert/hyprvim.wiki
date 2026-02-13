@@ -160,9 +160,7 @@ Command mode provides powerful window management, workspace navigation, and syst
 
 See [Commands](https://github.com/uhs-robert/hyprvim/wiki/Commands) for a list of all commands.
 
+
 <!-- Page Nav -->
-<div>
-<div align=left><a href="https://github.com/uhs-robert/hyprvim/wiki/3-%E2%80%90-Modes"><i><b><< Previous: Return to Modes</b></i></a></div>
-<div align=right><a href="https://github.com/uhs-robert/hyprvim/wiki/4-%E2%80%90-Tips-and-Tricks"><i><b>>> Next:Go to Tips</b></i></a></div>
-</div>
+<div align=right><a href="https://github.com/uhs-robert/hyprvim/wiki/Tips-and-Tricks"><i><b>>> Next:Go to Tips</b></i></a></div>
 <!-- Page Nav -->
