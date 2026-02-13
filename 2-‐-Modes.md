@@ -84,4 +84,9 @@ Command mode provides powerful window management, workspace navigation, and syst
 :reload         - Reload Hyprland configuration
 ```
 
-<div align=right><a href="https://github.com/uhs-robert/hyprvim/wiki/3-%E2%80%90-Advanced"><i>>> Next: Go to Advanced</i></a></div>
+<!-- Page Nav -->
+<div>
+<div align=left><a href="https://github.com/uhs-robert/hyprvim/wiki/2-%E2%80%90-Basics"><i><b><< Previous: Return to Basics</b></i></a></div>
+<div align=right><a href="https://github.com/uhs-robert/hyprvim/wiki/3-%E2%80%90-Advanced"><i><b>>> Next:Go to Advanced</b></i></a></div>
+</div>
+<!-- Page Nav -->
