@@ -89,5 +89,5 @@ $HYPRVIM_EDITOR = nvim  # or vim
 - `--keystroke-mode` - For terminals that don't accept clipboard paste
 
 <!-- Page Nav -->
-<div align=right><a href="https://github.com/uhs-robert/hyprvim/wiki/Tips-and-Tricks"><i><b>>> Next: Go to Tips</b></i></a></div>
+<div align=right><a href="https://github.com/uhs-robert/hyprvim/wiki/Tips-and-Tricks"><i><b>>> Next: Go to Tips and Tricks</b></i></a></div>
 <!-- Page Nav -->
