@@ -1,13 +1,3 @@
-## ⚡️ Quick Navigation
-
-**Basics:** [Activation](#activation) • [Navigation](#-navigation) • [Counts](#-counts) • [Operators](#-operators) • [Exiting](#-exiting)
-
-**Actions:** [Undo/Redo](#-undoredo) • [Find](#-find) • [Replace](#-replace) • [Indent](#-indent)
-
-**Modes:** [Visual Mode](#-visual-mode) • [Insert Mode](#-insert-mode) • [Command Mode](#-command-mode)
-
-**Advanced:** [Marks](#-marks) • [Registers](#-registers) • [Full Editor Anywhere](#-full-editor-access) • [Tips & Tricks](#-tips--tricks) • [Configuration](#configuration)
-
 ## 💻️ Activation / Exit
 
 - **Default:** `SUPER + ESCAPE` enters NORMAL mode
