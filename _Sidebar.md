@@ -1,6 +1,6 @@
 ## Getting Started
 
-### [Features and Configuration](#)
+### [Features and Configuration](Home)
 
 ## Basics / Edits
 
