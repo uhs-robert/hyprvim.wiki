@@ -1,39 +1,39 @@
 ## Getting Started
 
-### [HyprVim Configuration](Home)
+- #### [HyprVim Configuration](Home)
 
 ## Basics / Edits
 
-### [Enter Vim Mode](Basics)
+- #### [Enter Vim Mode](Basics)
 
-### [Navigation](Basics#-navigation)
+- #### [Navigation](Basics#-navigation)
 
-### [Counts](Basics#-counts)
+- #### [Counts](Basics#-counts)
 
-### [Operators](Basics#%EF%B8%8F-operators)
+- #### [Operators](Basics#%EF%B8%8F-operators)
 
-### [Common Edit Actions](Basics#-common-edit-actions)
+- #### [Common Edit Actions](Basics#-common-edit-actions)
 
-### [Find](Basics#-find)
+- #### [Find](Basics#-find)
 
-### [Exit Vim Mode](Basics#-exiting)
+- #### [Exit Vim Mode](Basics#-exiting)
 
-## Modes
+### Modes
 
-### [Visual Mode](Modes)
+- #### [Visual Mode](Modes)
 
-### [Insert Mode](Modes#%EF%B8%8F-insert-mode)
+- #### [Insert Mode](Modes#%EF%B8%8F-insert-mode)
 
-### [Command Mode](Modes#%EF%B8%8F-command-mode)
+- #### [Command Mode](Modes#%EF%B8%8F-command-mode)
 
 ## Advanced
 
-### [Marks](Advanced)
+- #### [Marks](Advanced)
 
-### [Registers](Advanced#-registers)
+- #### [Registers](Advanced#-registers)
 
-### [Edit Text in Vim/Nvim](Advanced#%EF%B8%8F-edit-text-in-vimnvim)
+- #### [Edit Text in Vim/Nvim](Advanced#%EF%B8%8F-edit-text-in-vimnvim)
 
 ## Tips & Tricks
 
-### [Example Usage](Tips-and-Tricks)
+- #### [Example Usage](Tips-and-Tricks)
