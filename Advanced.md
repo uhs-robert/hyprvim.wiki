@@ -77,7 +77,8 @@ Select any text and then activate this keybind to send the text to Vim/Nvim. Fro
 
 | Key | Description |
 | -------------- | --------------- |
-|`$HYPRVIM_LEADER+N`|Open editor with selection|
+|`$HYPRVIM_LEADER+N`|Open editor with selection in NORMAL mode|
+|`$HYPRVIM_LEADER+I`|Open editor with selection in INSERT mode|
 
 ### Opening Full Vim/Neovim
 
@@ -100,6 +101,7 @@ You can manually invoke this script outside of HyprVim. See [hyprland basics for
 
 - `--ask-ext` - Prompt for file extension (enables syntax highlighting)
 - `--keystroke-mode` - For terminals that don't accept clipboard paste
+- `--insert-mode` - Start the editor in INSERT mode instead of NORMAL mode
 
 <!-- Page Nav -->
 <div align=right><a href="https://github.com/uhs-robert/hyprvim/wiki/Tips-and-Tricks"><i><b>>> Next: Go to Tips and Tricks</b></i></a></div>
