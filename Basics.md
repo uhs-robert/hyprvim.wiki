@@ -1,9 +1,9 @@
-Basic commands required for vim movement, navigation, and text editing.
+Basic commands required for Vim movement, navigation, and text editing.
 
-## 💻️ Activation / Exit
+## 💻️ Enter / Exit Vim Mode
 
-- **Default:** `SUPER + ESCAPE` enters NORMAL mode
-- **Exit:** `ESC` returns to NORMAL mode, `ALT + ESCAPE` exits vim mode entirely
+- **Default:** Entry keybind is `SUPER + ESCAPE` to enter NORMAL mode
+- **Exit:** `ESC` returns to NORMAL mode. The entry keybind or `ALT + ESCAPE` will exit Vim mode
 
 ## 📍 Navigation
 
