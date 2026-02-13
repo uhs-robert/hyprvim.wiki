@@ -6,7 +6,7 @@
   - [Counts](Basics#-counts)
   - [Operators](Basics#%EF%B8%8F-operators)
   - [Common Edit Actions](Basics#-common-edit-actions)
-  - [Surround]Basics#-surround)
+  - [Surround](Basics#-surround)
   - [Find](Basics#-find)
   - [Exit Vim Mode](Basics#-exiting)
 - **[[Modes]]**
