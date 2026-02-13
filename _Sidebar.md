@@ -35,3 +35,5 @@
 ### [Edit Text in Vim/Nvim](Advanced#%EF%B8%8F-edit-text-in-vimnvim)
 
 ## Tips & Tricks
+
+### [Example Usage](Tips-and-Tricks)
