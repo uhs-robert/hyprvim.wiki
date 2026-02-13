@@ -8,9 +8,9 @@
 
 ### [Navigation](Basics#-navigation)
 
-### [Counts](Basics)
+### [Counts](Basics#-counts)
 
-### [Operators](Basics)
+### [Operators](Basics#-operators)
 
 ### [Exit Vim Mode](Basics#-exiting)
 
