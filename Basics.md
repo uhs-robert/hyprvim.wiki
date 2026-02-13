@@ -178,7 +178,7 @@ R → "hello"     - Replace next 5 characters with "hello"
 
 ## 🔍 Find
 
-`f`, `t`, and `/` commands will open a prompt for you to type in using your `$HYPRVIM_PROMPT` (see [Configuration](Home)).
+`f`, `t`, and `/` commands will open a prompt for you to type in using your `$HYPRVIM_PROMPT` (see [Configuration](#Configuration)).
 
 | Key             | Description                       |
 | --------------- | --------------------------------- |
