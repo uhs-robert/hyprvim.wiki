@@ -1,15 +1,17 @@
-HyprVim includes many modes from Vim. The goal is to be as faithful as possible for muscle memory from Vim to carry over. 
+HyprVim includes many modes from Vim. The goal is for your muscle memory from Vim to carry over seamlessly. 
 
-But some Hyprland and Desktop-specific conveniences were added for a better experience.
+But some Hyprland and Desktop-specific conveniences were added for a better experience and to handle edgecases.
 
 ## 👁️ Visual Mode
 
+### Entering VISUAL from NORMAL
+
 | Key         | Description          |
 | ----------- | -------------------- |
-| **v**       | Enter visual mode |
-| **SHIFT+V** | Enter line-wise visual mode   |
+| `v`       | Enter visual mode |
+| `SHIFT+V` | Enter line-wise visual mode   |
 
-### In Visual Mode
+### In VISUAL Mode
 
 - Use navigation keys (`h`, `j`, `k`, `l`, `w`, `b`, etc.) to extend selection
 - Press `y` to yank selection
@@ -19,21 +21,23 @@ But some Hyprland and Desktop-specific conveniences were added for a better expe
 
 ## ✏️ Insert Mode
 
+### Entering INSERT from NORMAL
+
 | Key         | Description          |
 | ----------- | -------------------- |
-| **I**       | Insert before cursor |
-| **A**       | Insert after cursor  |
-| **SHIFT+A** | Insert at line end   |
-| **SHIFT+I** | Insert at line start |
-| **O**            | Open line below               |
-| **SHIFT+O**      | Open line above               |
-| **CTRL+O**       | Open line below (Shift+Enter) |
-| **CTRL SHIFT+O** | Open line above (Shift+Enter) |
+| `I`       | Insert before cursor |
+| `A`       | Insert after cursor  |
+| `SHIFT+A` | Insert at line end   |
+| `SHIFT+I` | Insert at line start |
+| `O`            | Open line below               |
+| `SHIFT+O`      | Open line above               |
+| `CTRL+O`       | Open line below (Shift+Enter) |
+| `CTRL SHIFT+O` | Open line above (Shift+Enter) |
 
 > [!TIP]
 > In a chat app? Use [CTRL+O] to append a new line without sending your message.
 
-### In Insert Mode:
+### In INSERT Mode:
 
 - All keys will pass through except for `ESC`. You may type normally, just like in Vim. 
 - Keep in mind, a submap is still active while in INSERT mode. So, only your `bindu` keys from Hyprland will work while in a submap.
@@ -43,6 +47,12 @@ But some Hyprland and Desktop-specific conveniences were added for a better expe
 > [Learn more about bindu here](https://wiki.hypr.land/Configuring/Binds/#bind-flags), to make keybinds global to all submaps.
 
 ## ⌨️ Command Mode
+
+### Entering COMMAND from NORMAL
+| Key         | Description          |
+| ----------- | -------------------- |
+| `:`      | Insert before cursor |
+
 
 Press `:` from NORMAL mode to enter COMMAND mode.
 
