@@ -29,11 +29,16 @@ HyprVim includes many modes from Vim. The goal is to be as faithful as possible 
 | **CTRL+O**       | Open line below (Shift+Enter) |
 | **CTRL SHIFT+O** | Open line above (Shift+Enter) |
 
-**In Insert Mode:**
+> [!TIP]
+> In a chat app? Use [CTRL+O] to append a new line without sending your message.
 
-- Type normally - standard keyboard input
-- Press `ESC` to return to NORMAL mode
-- All vim navigation is disabled in insert mode
+### Note on Insert Mode:
+
+All keys will pass through except for ESC. You may type normally, just like in Vim. 
+
+However, a submap is still active, so only your `bindu` keys from Hyprland will work. [Learn more about bindu](https://wiki.hypr.land/Configuring/Binds/#bind-flags).
+
+Press `ESC` to return to NORMAL mode.
 
 ## ⌨️ Command Mode
 
@@ -106,6 +111,9 @@ Command mode provides powerful window management, workspace navigation, and syst
 | ------------- | ---------------------------------------- |
 | `:help`, `:h` | Show keybindings help                    |
 | `:%s`, `:s`   | Open native find/replace dialog (Ctrl+H) |
+
+> [!NOTE]
+> `%s` only opens the native find/replace dialog. Implementing a scripted find/replace is not only unreliable but also less efficient and could break formatting. You may need to [TAB] through the interface or [drive the mouse cursor with your keyboard](https://github.com/uhs-robert/hyprvim/tree/main/extras/wl-kbptr) to complete the operation.
 
 ### Command Examples
 
