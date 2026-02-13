@@ -1,10 +1,16 @@
 There are a lot of tips we can offer here. If you've already read everything else in the Wiki, then the next best place to go is to [check out the extras](https://github.com/uhs-robert/hyprvim/tree/main/extras).
 
-Specifically, start with [Hyprland Basics](https://github.com/uhs-robert/hyprvim/tree/main/extras/hyprland-basics), which covers **how to use these keybinds outside of vim-mode**. Some keybinds I would recommend grabbing are: "Set Mark", "Jump Mark", "Open Vim Anywhere", and "Open Command Mode"; these can be pretty handy to use on the fly.
-
 The extras also include Submaps for "Resize", "Move", and even [keyboard-driven mouse movement](https://github.com/uhs-robert/hyprvim/tree/main/extras/wl-kbptr). There's a lot that can be learned from another configuration setup, even if you already have many of these things.
 
-Back to Vim-mode, here are some tips and tricks if you're feeling stuck...
+## Using HyprVim Keybinds Outside of Vim Modes
+In [Hyprland Basics](https://github.com/uhs-robert/hyprvim/tree/main/extras/hyprland-basics), you can learn about **how to use HyprVim keybinds outside of vim-mode**. This way, you can use the shell scripts without entering Vim-mode.
+
+### Recommended Keybinds to Grab
+
+- `Set Mark`
+- `Jump Mark`
+- `Open Vim Anywhere`
+- `Open Command Mode`
 
 ## Combining Features
 
