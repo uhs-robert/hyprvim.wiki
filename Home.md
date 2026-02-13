@@ -6,8 +6,11 @@ Built on Hyprland’s native submap system, uses standard keyboard shortcut macr
 
 This Wiki documents how to use HyprVim, configuration, all available keybindings and commands, and how to use those commands outside of HyprVim as well. Think of this as your man page.
 
-> [!NOTE]
-> For further customization, see extras: [waybar hyprsubmap indicator](https://github.com/uhs-robert/hyprvim/tree/main/extras/waybar), [keyboard-driven mouse control](https://github.com/uhs-robert/hyprvim/tree/main/extras/wl-kbptr), [other hyprland submaps](https://github.com/uhs-robert/hyprvim/tree/main/extras/hyprland-basics), [web browser Vim navigation](https://github.com/uhs-robert/hyprvim/tree/main/extras/vimium), and [even more](https://github.com/uhs-robert/hyprvim/tree/main/extras).
+## Getting Started
+
+Check out [[Configuration]] first. 
+
+Then work your way through [[Basics]], [[Modes]], [[Advanced]], and [Tips and Tricks](tips-and-tricks).
 
 ## Resources
 
