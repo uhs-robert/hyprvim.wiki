@@ -1,4 +1,4 @@
-Covers basic commands for vim movement, navigation, and text editing.
+Basic commands required for vim movement, navigation, and text editing.
 
 ## 💻️ Activation / Exit
 
