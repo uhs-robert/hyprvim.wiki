@@ -2,10 +2,12 @@ HyprVim includes many modes from Vim. The goal is to be as faithful as possible 
 
 ## 👁️ Visual Mode
 
-- **V** - Enter visual mode
-- **SHIFT+V** - Enter line-wise visual mode
+| Key         | Description          |
+| ----------- | -------------------- |
+| **v**       | Enter visual mode |
+| **SHIFT+V** | Enter line-wise visual mode   |
 
-**In Visual Mode:**
+### In Visual Mode
 
 - Use navigation keys (`h`, `j`, `k`, `l`, `w`, `b`, etc.) to extend selection
 - Press `y` to yank selection
