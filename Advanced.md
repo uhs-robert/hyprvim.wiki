@@ -64,71 +64,7 @@ dd          -- Delete line to unnamed (""), register 0 still has yank
 
 **Note:** Registers are stored in tmpfs and cleared on reboot.
 
-## ✏️ Insert Mode
-
-| Key         | Description          |
-| ----------- | -------------------- |
-| **I**       | Insert before cursor |
-| **A**       | Insert after cursor  |
-| **SHIFT+A** | Insert at line end   |
-| **SHIFT+I** | Insert at line start |
-
-| Key              | Description                   |
-| ---------------- | ----------------------------- |
-| **O**            | Open line below               |
-| **SHIFT+O**      | Open line above               |
-| **CTRL+O**       | Open line below (Shift+Enter) |
-| **CTRL SHIFT+O** | Open line above (Shift+Enter) |
-
-**In Insert Mode:**
-
-- Type normally - standard keyboard input
-- Press `ESC` to return to NORMAL mode
-- All vim navigation is disabled in insert mode
-
-## 🔍 Find
-
-| Key             | Description                       |
-| --------------- | --------------------------------- |
-| **SLASH**       | Search forward (/)                |
-| **SHIFT+SLASH** | Search backward (?)               |
-| **SHIFT+8**     | Search word forward (\*)          |
-| **SHIFT+3**     | Search word backward              |
-| **F**           | Find forward (f)                  |
-| **SHIFT+F**     | Find backward (F)                 |
-| **T**           | Find till forward (t)             |
-| **SHIFT+T**     | Find till backward (T)            |
-| **N**           | Find next match (n)               |
-| **SHIFT+N**     | Find previous match (N)           |
-| **SEMICOLON**   | Repeat find in same direction (;) |
-| **COMMA**       | Repeat find in opposite direction |
-
-### Interactive Find Operations
-
-- `/` - Search forward (opens input dialog)
-- `?` - Search backward (opens input dialog)
-- `f` - Find character forward (opens input dialog)
-- `F` - Find character backward (opens input dialog)
-- `t` - Till character forward (opens input dialog)
-- `T` - Till character backward (opens input dialog)
-- `*` - Search forward for word under cursor
-- `#` - Search backward for word under cursor
-- `n` - Next match (in search direction)
-- `N` - Previous match (opposite direction)
-
-### Configuration
-
-Set `HYPRVIM_PROMPT` environment variable to choose input tool:
-
-```bash
-$HYPRVIM_PROMPT = wofi  # or rofi, tofi, fuzzel, dmenu, zenity, kdialog
-```
-
-Auto-detection order: rofi → wofi → tofi → fuzzel → dmenu → zenity → kdialog
-
-
-
-## ✏️ Full Editor Access
+## ✏️ Edit Text in Vim/Nvim
 
 - **$HYPRVIM_LEADER+N** - Open editor with selection
 
@@ -151,15 +87,6 @@ $HYPRVIM_EDITOR = nvim  # or vim
 
 - `--ask-ext` - Prompt for file extension (enables syntax highlighting)
 - `--keystroke-mode` - For terminals that don't accept clipboard paste
-
-## ⌨️ Command Mode
-
-Press `:` from NORMAL mode to enter COMMAND mode.
-
-Command mode provides powerful window management, workspace navigation, and system control.
-
-See [Commands](https://github.com/uhs-robert/hyprvim/wiki/Commands) for a list of all commands.
-
 
 <!-- Page Nav -->
 <div align=right><a href="https://github.com/uhs-robert/hyprvim/wiki/Tips-and-Tricks"><i><b>>> Next:Go to Tips</b></i></a></div>
