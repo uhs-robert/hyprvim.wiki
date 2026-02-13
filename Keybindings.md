@@ -1,4 +1,14 @@
-## Activation / Exit
+## ⚡️ Quick Navigation
+
+**Basics:** [Activation](#activation) • [Navigation](#-navigation) • [Counts](#-counts) • [Operators](#-operators) • [Exiting](#-exiting) • [Resources](#resources) 
+
+**Modes:** [Visual Mode](#-visual-mode) • [Insert Mode](#-insert-mode) • [Command Mode](#-command-mode)
+
+**Actions:** [Undo/Redo](#-undoredo) • [Find](#-find) • [Replace](#-replace) • [Indent](#-indent)
+
+**Advanced:** [Marks](#-marks) • [Registers](#-registers) • [Full Editor Anywhere](#-full-editor-access) • [Tips & Tricks](#-tips--tricks) • [Configuration](#configuration) 
+
+## 💻️ Activation / Exit
 
 - **Default:** `SUPER + ESCAPE` enters NORMAL mode
 - **Exit:** `ESC` returns to NORMAL mode, `ALT + ESCAPE` exits vim mode entirely
@@ -65,7 +75,6 @@
 | **SHIFT+G**           | Go to document end (G)            |
 | **H**                 | Show keybindings help (gh)        |
 | **M**                 | Show marks list (gm)              |
-| **$HYPRVIM_LEADER+N** | Open editor with selection        |
 
 ### 🔢 Counts
 
@@ -116,7 +125,7 @@ Text objects allow you to operate on semantic units:
 
 **Example usage:**
 
-```
+```text
 dw      - Delete word (from cursor to end)
 3dw     - Delete 3 words
 dd      - Delete line
@@ -202,13 +211,13 @@ Prefix any yank, delete, or paste operation with `"<register>`:
 
 ### Register Workflow Example
 
-```
-yy          - Yank line to unnamed ("") and yank (0) registers
-dd          - Delete line to unnamed (""), register 0 still has yank
-"0p         - Paste the yanked line (not the deleted one)
-"ayy        - Yank another line to register a
-"_dd        - Delete line without overwriting clipboard
-"ap         - Paste from register a
+```lua
+yy          -- Yank line to unnamed ("") and yank (0) registers
+dd          -- Delete line to unnamed (""), register 0 still has yank
+"0p         -- Paste the yanked line (not the deleted one)
+"ayy        -- Yank another line to register a
+"_dd        -- Delete line without overwriting clipboard
+"ap         -- Paste from register a
 ```
 
 **Note:** Registers are stored in tmpfs and cleared on reboot.
