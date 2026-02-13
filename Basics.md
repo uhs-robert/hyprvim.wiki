@@ -131,6 +131,46 @@ yy      - Yank (copy) line
 yiw     - Yank inner word
 ```
 
+## 🔍 Find
+
+| Key             | Description                       |
+| --------------- | --------------------------------- |
+| **SLASH**       | Search forward (/)                |
+| **SHIFT+SLASH** | Search backward (?)               |
+| **SHIFT+8**     | Search word forward (\*)          |
+| **SHIFT+3**     | Search word backward              |
+| **F**           | Find forward (f)                  |
+| **SHIFT+F**     | Find backward (F)                 |
+| **T**           | Find till forward (t)             |
+| **SHIFT+T**     | Find till backward (T)            |
+| **N**           | Find next match (n)               |
+| **SHIFT+N**     | Find previous match (N)           |
+| **SEMICOLON**   | Repeat find in same direction (;) |
+| **COMMA**       | Repeat find in opposite direction |
+
+### Interactive Find Operations
+
+- `/` - Search forward (opens input dialog)
+- `?` - Search backward (opens input dialog)
+- `f` - Find character forward (opens input dialog)
+- `F` - Find character backward (opens input dialog)
+- `t` - Till character forward (opens input dialog)
+- `T` - Till character backward (opens input dialog)
+- `*` - Search forward for word under cursor
+- `#` - Search backward for word under cursor
+- `n` - Next match (in search direction)
+- `N` - Previous match (opposite direction)
+
+### Configuration
+
+Set `HYPRVIM_PROMPT` environment variable to choose input tool:
+
+```bash
+$HYPRVIM_PROMPT = wofi  # or rofi, tofi, fuzzel, dmenu, zenity, kdialog
+```
+
+Auto-detection order: rofi → wofi → tofi → fuzzel → dmenu → zenity → kdialog
+
 ## 🚪 Exiting
 
 | Key                     | Description                                     |
