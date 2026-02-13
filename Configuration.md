@@ -1,1 +1,30 @@
-New
+## Configuration
+
+HyprVim can be customized via `~/.config/hypr/hyprvim/settings.conf`:
+
+> [!TIP]
+> Copy the [./settings.conf.example](https://github.com/uhs-robert/hyprvim/blob/main/settings.conf.example) and rename it to `settings.conf` to get started quickly. All configuration operations are explained in that file.
+
+```bash
+## Leader key (default: SUPER)
+$HYPRVIM_LEADER = SUPER
+$HYPRVIM_ACTIVATE = ESCAPE
+
+## Prompt tool (auto-detects if empty)
+$HYPRVIM_PROMPT = wofi  # or rofi, tofi, fuzzel, dmenu
+
+## Editor for :e command
+$HYPRVIM_EDITOR = nvim  # or vim
+
+## Lock command
+$HYPRVIM_LOCK = hyprlock  # or swaylock, gtklock
+
+## Terminal
+$HYPRVIM_TERMINAL = kitty --class floating-help -e
+
+## Mark notifications (1 = enabled)
+$HYPRVIM_MARK_NOTIFY = 1
+
+## Debug mode (1 = enabled)
+$HYPRVIM_DEBUG =
+```
