@@ -1,3 +1,5 @@
+Covers each mode aside from NORMAL.
+
 ## ⌨️ Command Mode
 
 Press `:` from NORMAL mode to enter COMMAND mode.
