@@ -18,8 +18,8 @@ Basic commands required for Vim movement, navigation, operators, counts, and tex
 | **L**         | Move right (with count) |
 | **SHIFT+H**   | Jump to line start      |
 | **SHIFT+L**   | Jump to line end        |
-| **SHIFT+J**   | Move down (with count)  |
-| **SHIFT+K**   | Move up (with count)    |
+| **SHIFT+J**   | Move down and to line start (with count)  |
+| **SHIFT+K**   | Move up and to line start (with count)    |
 | **CTRL+H**    | Ctrl left (with count)  |
 | **CTRL+J**    | Ctrl down (with count)  |
 | **CTRL+K**    | Ctrl up (with count)    |
@@ -88,13 +88,15 @@ Type numbers before motions/operators to repeat them:
 | ----------- | -------------------------------------- |
 | **SHIFT+D** | Delete to line end                     |
 | **SHIFT+X** | Delete char before cursor (with count) |
-| **X**       | Delete char under cursor (with count)  |
+| **X**       | Delete char in front of cursor (with count)  |
+| d | Start d-motion (see below) |
 
 ### Change (Delete and enter insert)
 
 | Key         | Description        |
 | ----------- | ------------------ |
 | **SHIFT+C** | Change to line end |
+| c | Start c-motion (see below) |
 
 ### Yank (Copy)
 
@@ -102,12 +104,13 @@ Type numbers before motions/operators to repeat them:
 | ----------- | ------------------- |
 | **P**       | Paste after cursor  |
 | **SHIFT+P** | Paste before cursor |
+| y | Start y-motion (see below) |
 
 ### Operator + Motion
 
-- **D** - Delete with motion (dw dd diw)
-- **C** - Change with motion (cw cc ciw)
-- **Y** - Yank with motion (yw yy yiw)
+- **D** - Delete with motion (`dw`, `dd`, `diw`)
+- **C** - Change with motion (`cw`, `cc`, `ciw`)
+- **Y** - Yank with motion (`yw`, `yy`, `yiw`)
 
 ### Text Objects
 
@@ -142,7 +145,8 @@ yiw     - Yank inner word
 | **U**      | Undo        |
 | **CTRL+R** | Redo        |
 
-**Note:** Undo/redo depends on application support for Ctrl+Z / Ctrl+Y.
+> [!NOTE:]
+> Undo/redo depends on application support for Ctrl+Z / Ctrl+Y.
 
 ### Replace
 
