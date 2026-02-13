@@ -25,7 +25,7 @@ But some Hyprland and Desktop-specific conveniences were added for a better expe
 
 | Key         | Description          |
 | ----------- | -------------------- |
-| `I`       | Insert before cursor |
+| `i`       | Insert before cursor |
 | `a`       | Insert after cursor  |
 | `SHIFT+a` | Insert at line end   |
 | `SHIFT+i` | Insert at line start |
