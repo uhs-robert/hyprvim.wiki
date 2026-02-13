@@ -131,6 +131,45 @@ yy      - Yank (copy) line
 yiw     - Yank inner word
 ```
 
+## 📄 Common Edit Actions
+
+### Undo/Redo
+
+| Key        | Description |
+| ---------- | ----------- |
+| **U**      | Undo        |
+| **CTRL+R** | Redo        |
+
+**Note:** Undo/redo depends on application support for Ctrl+Z / Ctrl+Y.
+
+### Replace
+
+- **R** - Replace character (r<char>)
+- **SHIFT+R** - Replace forward (R)
+
+#### Replace Operations
+
+| Key        | Description                                             |
+| ---------- | ------------------------------------------------------- |
+| `r<char>`  | Replace character under cursor instantly (no prompt)    |
+| `5r<char>` | Replace 5 characters with same character (prompts once) |
+| `R`        | Replace forward with string (prompts for text)          |
+
+#### Examples
+
+```
+rx              - Replace current character with 'x'
+5ra             - Replace next 5 characters with 'aaaaa'
+R → "hello"     - Replace next 5 characters with "hello"
+```
+
+### Indent
+
+| Key              | Description       |
+| ---------------- | ----------------- |
+| **SHIFT+PERIOD** | Indent line (>)   |
+| **SHIFT+COMMA**  | Unindent line (<) |
+
 ## 🔍 Find
 
 | Key             | Description                       |
@@ -170,45 +209,6 @@ $HYPRVIM_PROMPT = wofi  # or rofi, tofi, fuzzel, dmenu, zenity, kdialog
 ```
 
 Auto-detection order: rofi → wofi → tofi → fuzzel → dmenu → zenity → kdialog
-
-## 📄 Common Edit Actions
-
-### Undo/Redo
-
-| Key        | Description |
-| ---------- | ----------- |
-| **U**      | Undo        |
-| **CTRL+R** | Redo        |
-
-**Note:** Undo/redo depends on application support for Ctrl+Z / Ctrl+Y.
-
-### Replace
-
-- **R** - Replace character (r<char>)
-- **SHIFT+R** - Replace forward (R)
-
-#### Replace Operations
-
-| Key        | Description                                             |
-| ---------- | ------------------------------------------------------- |
-| `r<char>`  | Replace character under cursor instantly (no prompt)    |
-| `5r<char>` | Replace 5 characters with same character (prompts once) |
-| `R`        | Replace forward with string (prompts for text)          |
-
-#### Examples
-
-```
-rx              - Replace current character with 'x'
-5ra             - Replace next 5 characters with 'aaaaa'
-R → "hello"     - Replace next 5 characters with "hello"
-```
-
-### Indent
-
-| Key              | Description       |
-| ---------------- | ----------------- |
-| **SHIFT+PERIOD** | Indent line (>)   |
-| **SHIFT+COMMA**  | Unindent line (<) |
 
 ## 🚪 Exiting
 
