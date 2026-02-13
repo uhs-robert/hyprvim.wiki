@@ -1,4 +1,6 @@
-HyprVim includes many modes from Vim. The goal is to be as faithful as possible for muscle memory from Vim to carry over. But some Hyprland and Desktop-specific conveniences were added for a better experience.
+HyprVim includes many modes from Vim. The goal is to be as faithful as possible for muscle memory from Vim to carry over. 
+
+But some Hyprland and Desktop-specific conveniences were added for a better experience.
 
 ## 👁️ Visual Mode
 
@@ -31,13 +33,14 @@ HyprVim includes many modes from Vim. The goal is to be as faithful as possible 
 > [!TIP]
 > In a chat app? Use [CTRL+O] to append a new line without sending your message.
 
-### Note on Insert Mode:
+### In Insert Mode:
 
-All keys will pass through except for ESC. You may type normally, just like in Vim. 
+- All keys will pass through except for `ESC`. You may type normally, just like in Vim. 
+- Keep in mind, a submap is still active while in INSERT mode. So, only your `bindu` keys from Hyprland will work while in a submap.
+- Press `ESC` to return to NORMAL mode.
 
-However, a submap is still active, so only your `bindu` keys from Hyprland will work. [Learn more about bindu](https://wiki.hypr.land/Configuring/Binds/#bind-flags).
-
-Press `ESC` to return to NORMAL mode.
+> [!NOTE]
+> [Learn more about bindu here](https://wiki.hypr.land/Configuring/Binds/#bind-flags), to make keybinds global to all submaps.
 
 ## ⌨️ Command Mode
 
