@@ -54,6 +54,9 @@ $HYPRVIM_MARK_NOTIFY = 1
 $HYPRVIM_DEBUG =
 ```
 
+> [!NOTE]
+> For further customization, see extras: [waybar hyprsubmap indicator](./extras/waybar) [keyboard-driven mouse control](./extras/wl-kbptr/README.md), [web browser Vim navigation](./extras/vimium/README.md), and [even more](./extras).
+
 ## Resources
 
 - **GitHub:** [HyprVim Repository](https://github.com/yourusername/hyprvim)
