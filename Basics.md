@@ -11,64 +11,64 @@ Basic commands required for Vim movement, navigation, operators, counts, and tex
 
 | Key           | Description             |
 | ------------- | ----------------------- |
-| **H**         | Move left (with count)  |
-| **BACKSPACE** | Move left (with count)  |
-| **J**         | Move down (with count)  |
-| **K**         | Move up (with count)    |
-| **L**         | Move right (with count) |
-| **SHIFT+H**   | Jump to line start      |
-| **SHIFT+L**   | Jump to line end        |
-| **SHIFT+J**   | Move down and to line start (with count)  |
-| **SHIFT+K**   | Move up and to line start (with count)    |
-| **CTRL+H**    | Ctrl left (with count)  |
-| **CTRL+J**    | Ctrl down (with count)  |
-| **CTRL+K**    | Ctrl up (with count)    |
-| **CTRL+L**    | Ctrl right (with count) |
+| `H`         | Move left (with count)  |
+| `BACKSPACE` | Move left (with count)  |
+| `J`         | Move down (with count)  |
+| `K`         | Move up (with count)    |
+| `L`         | Move right (with count) |
+| `SHIFT+H`   | Jump to line start      |
+| `SHIFT+L`   | Jump to line end        |
+| `SHIFT+J`   | Move down and to line start (with count)  |
+| `SHIFT+K`   | Move up and to line start (with count)    |
+| `CTRL+H`    | Ctrl left (with count)  |
+| `CTRL+J`    | Ctrl down (with count)  |
+| `CTRL+K`    | Ctrl up (with count)    |
+| `CTRL+L`    | Ctrl right (with count) |
 
 ### Text Movement
 
 | Key                    | Description                    |
 | ---------------------- | ------------------------------ |
-| **B**                  | Move back word (with count)    |
-| **E**                  | Move to word end (with count)  |
-| **W**                  | Move forward word (with count) |
-| **SHIFT+B**            | Move back WORD (with count)    |
-| **SHIFT+E**            | Move to WORD end (with count)  |
-| **SHIFT+W**            | Move forward WORD (with count) |
-| **SHIFT+BRACKETLEFT**  | Jump to paragraph start ({)    |
-| **SHIFT+BRACKETRIGHT** | Jump to paragraph end (})      |
+| `B`                  | Move back word (with count)    |
+| `E`                  | Move to word end (with count)  |
+| `W`                  | Move forward word (with count) |
+| `SHIFT+B`            | Move back WORD (with count)    |
+| `SHIFT+E`            | Move to WORD end (with count)  |
+| `SHIFT+W`            | Move forward WORD (with count) |
+| `SHIFT+BRACKETLEFT`  | Jump to paragraph start ({)    |
+| `SHIFT+BRACKETRIGHT` | Jump to paragraph end (})      |
 
 ### Line Movement
 
 | Key             | Description                        |
 | --------------- | ---------------------------------- |
-| **SHIFT+MINUS** | Jump to first non-blank (^)        |
-| **SHIFT+6**     | Jump to first non-blank (^)        |
-| **0**           | Jump to line start or append digit |
-| **SHIFT+4**     | Jump to line end ($)               |
+| `SHIFT+MINUS` | Jump to first non-blank (^)        |
+| `SHIFT+6`     | Jump to first non-blank (^)        |
+| `0`           | Jump to line start or append digit |
+| `SHIFT+4`     | Jump to line end ($)               |
 
 ### Page/Document Movement
 
 | Key             | Description                        |
 | --------------- | ---------------------------------- |
-| **SHIFT+G**     | Jump to document end               |
-| **SHIFT+GRAVE** | Jump to document end (~)           |
-| **CTRL+D**      | Scroll down half page (with count) |
-| **CTRL+F**      | Scroll down full page (with count) |
-| **CTRL+U**      | Scroll up half page (with count)   |
-| **CTRL+B**      | Scroll up full page (with count)   |
+| `SHIFT+G`     | Jump to document end               |
+| `SHIFT+GRAVE` | Jump to document end (~)           |
+| `CTRL+D`      | Scroll down half page (with count) |
+| `CTRL+F`      | Scroll down full page (with count) |
+| `CTRL+U`      | Scroll up half page (with count)   |
+| `CTRL+B`      | Scroll up full page (with count)   |
 
 ### Go Motions (g prefix)
 
 | Key         | Description                       |
 | ----------- | --------------------------------- |
-| **E**       | Move to end of previous word (ge) |
-| **SHIFT+T** | Go to previous tab (gT)           |
-| **T**       | Go to next tab (gt)               |
-| **G**       | Go to document start (gg)         |
-| **SHIFT+G** | Go to document end (G)            |
-| **H**       | Show keybindings help (gh)        |
-| **M**       | Show marks list (gm)              |
+| `E`       | Move to end of previous word (ge) |
+| `SHIFT+T` | Go to previous tab (gT)           |
+| `T`       | Go to next tab (gt)               |
+| `G`       | Go to document start (gg)         |
+| `SHIFT+G` | Go to document end (G)            |
+| `H`       | Show keybindings help (gh)        |
+| `M`       | Show marks list (gm)              |
 
 ## 🔢 Counts
 
@@ -86,31 +86,31 @@ Type numbers before motions/operators to repeat them:
 
 | Key         | Description                            |
 | ----------- | -------------------------------------- |
-| **SHIFT+D** | Delete to line end                     |
-| **SHIFT+X** | Delete char before cursor (with count) |
-| **X**       | Delete char in front of cursor (with count)  |
-| d | Start d-motion (see below) |
+| `SHIFT+D` | Delete to line end                     |
+| `SHIFT+X` | Delete char before cursor (with count) |
+| `X`       | Delete char in front of cursor (with count)  |
+| `d` | Start d-motion (see below) |
 
 ### Change (Delete and enter insert)
 
 | Key         | Description        |
 | ----------- | ------------------ |
-| **SHIFT+C** | Change to line end |
-| c | Start c-motion (see below) |
+| `SHIFT+C` | Change to line end |
+| `c` | Start c-motion (see below) |
 
 ### Yank (Copy)
 
 | Key         | Description         |
 | ----------- | ------------------- |
-| **P**       | Paste after cursor  |
-| **SHIFT+P** | Paste before cursor |
-| y | Start y-motion (see below) |
+| `P`       | Paste after cursor  |
+| `SHIFT+P` | Paste before cursor |
+| `y` | Start y-motion (see below) |
 
 ### Operator + Motion
 
-- **D** - Delete with motion (`dw`, `dd`, `diw`)
-- **C** - Change with motion (`cw`, `cc`, `ciw`)
-- **Y** - Yank with motion (`yw`, `yy`, `yiw`)
+- `D` - Delete with motion (`dw`, `dd`, `diw`)
+- `C` - Change with motion (`cw`, `cc`, `ciw`)
+- `Y` - Yank with motion (`yw`, `yy`, `yiw`)
 
 ### Text Objects
 
@@ -142,16 +142,16 @@ yiw     - Yank inner word
 
 | Key        | Description |
 | ---------- | ----------- |
-| **U**      | Undo        |
-| **CTRL+R** | Redo        |
+| `U`      | Undo        |
+| `CTRL+R` | Redo        |
 
 > [!NOTE]
 > Undo/redo depends on application support for Ctrl+Z / Ctrl+Y.
 
 ### Replace
 
-- **R** - Replace character (r<char>)
-- **SHIFT+R** - Replace forward (R)
+- `R` - Replace character (r<char>)
+- `SHIFT+R` - Replace forward (R)
 
 #### Replace Operations
 
@@ -173,8 +173,8 @@ R → "hello"     - Replace next 5 characters with "hello"
 
 | Key              | Description       |
 | ---------------- | ----------------- |
-| **SHIFT+PERIOD** | Indent line (>)   |
-| **SHIFT+COMMA**  | Unindent line (<) |
+| `SHIFT+PERIOD` | Indent line (>)   |
+| `SHIFT+COMMA`  | Unindent line (<) |
 
 ## 🔍 Find
 
@@ -182,18 +182,18 @@ R → "hello"     - Replace next 5 characters with "hello"
 
 | Key             | Description                       |
 | --------------- | --------------------------------- |
-| **SLASH**       | Search forward (/)                |
-| **SHIFT+SLASH** | Search backward (?)               |
-| **SHIFT+8**     | Search selected word forward (\*)          |
-| **SHIFT+3**     | Search selected word backward              |
-| **F**           | Find forward (f)                  |
-| **SHIFT+F**     | Find backward (F)                 |
-| **T**           | Find till forward (t)             |
-| **SHIFT+T**     | Find till backward (T)            |
-| **N**           | Find next match (n)               |
-| **SHIFT+N**     | Find previous match (N)           |
-| **SEMICOLON**   | Repeat find in same direction (;) |
-| **COMMA**       | Repeat find in opposite direction |
+| `SLASH` | Search forward (/)                |
+| `SHIFT+SLASH` | Search backward (?)               |
+| `SHIFT+8`    | Search selected word forward (\*)          |
+| `SHIFT+3`    | Search selected word backward              |
+| `F` | Find forward (f)                  |
+| `SHIFT+F` | Find backward (F)                 |
+| `T` | Find till forward (t)             |
+| `SHIFT+T` | Find till backward (T)            |
+| `N` | Find next match (n)               |
+| `SHIFT+N` | Find previous match (N)           |
+| `SEMICOLON` | Repeat find in same direction (;) |
+| `COMMA` | Repeat find in opposite direction |
 
 > [!NOTE]
 > These operations all rely on the application supporting [CTRL + F]. The `n` and `N` commands use [F3] and [SHIFT + F3] respectively.
