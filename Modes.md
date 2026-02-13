@@ -26,13 +26,13 @@ But some Hyprland and Desktop-specific conveniences were added for a better expe
 | Key         | Description          |
 | ----------- | -------------------- |
 | `I`       | Insert before cursor |
-| `A`       | Insert after cursor  |
-| `SHIFT+A` | Insert at line end   |
-| `SHIFT+I` | Insert at line start |
-| `O`            | Open line below               |
-| `SHIFT+O`      | Open line above               |
-| `CTRL+O`       | Open line below (Shift+Enter) |
-| `CTRL SHIFT+O` | Open line above (Shift+Enter) |
+| `a`       | Insert after cursor  |
+| `SHIFT+a` | Insert at line end   |
+| `SHIFT+i` | Insert at line start |
+| `o`            | Open line below               |
+| `SHIFT+o`      | Open line above               |
+| `CTRL+o`       | Open line below (Shift+Enter) |
+| `CTRL SHIFT+o` | Open line above (Shift+Enter) |
 
 > [!TIP]
 > In a chat app? Use [CTRL+O] to append a new line without sending your message.
