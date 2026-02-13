@@ -8,9 +8,11 @@ This Wiki documents how to use HyprVim, configuration, all available keybindings
 
 ## Getting Started
 
-Check out [[Configuration]] first. 
+Please follow the [installation steps from the readme](https://github.com/uhs-robert/hyprvim?tab=readme-ov-file#-installation)
 
-Then work your way through [[Basics]], [[Modes]], [[Advanced]], and [Tips and Tricks](tips-and-tricks).
+Then get started with [[Configuration]]. 
+
+From there, work your way through [[Basics]], [[Modes]], [[Advanced]], and [Tips and Tricks](tips-and-tricks).
 
 ## Resources
 
