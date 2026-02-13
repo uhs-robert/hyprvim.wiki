@@ -4,7 +4,7 @@
 
 Built on Hyprland’s native submap system, uses standard keyboard shortcut macros to emulate Vim-style navigation and text editing.
 
-This Wiki documents configuration as well as all available keybindings and commands.
+This Wiki documents how to use HyprVim, configuration, all available keybindings and commands, and how to use those commands outside of HyprVim as well. Think of this as your man page.
 
 ## Features
 - **🚦 Vim Modes** - NORMAL, INSERT, VISUAL, V-LINE, and COMMAND modes
