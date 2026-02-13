@@ -1,9 +1,10 @@
 ## Getting Started
+[[Overview]]
 
-## Getting Started
+## Basics / Edits
 
-## Getting Started
+## Modes
 
-## Getting Started
+## Advanced
 
-## Getting Started
+## Tips & Tricks
