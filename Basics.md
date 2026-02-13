@@ -9,26 +9,26 @@ Basic commands required for Vim movement, navigation, operators, counts, and tex
 
 ## 📍 Navigation
 
-| Key           | Description             |
-| ------------- | ----------------------- |
-| `H`         | Move left (with count)  |
-| `BACKSPACE` | Move left (with count)  |
-| `J`         | Move down (with count)  |
-| `K`         | Move up (with count)    |
-| `L`         | Move right (with count) |
-| `SHIFT+H`   | Jump to line start      |
-| `SHIFT+L`   | Jump to line end        |
-| `SHIFT+J`   | Move down and to line start (with count)  |
-| `SHIFT+K`   | Move up and to line start (with count)    |
-| `CTRL+H`    | Ctrl left (with count)  |
-| `CTRL+J`    | Ctrl down (with count)  |
-| `CTRL+K`    | Ctrl up (with count)    |
-| `CTRL+L`    | Ctrl right (with count) |
+| Key         | Description                              |
+| ----------- | ---------------------------------------- |
+| `H`         | Move left (with count)                   |
+| `BACKSPACE` | Move left (with count)                   |
+| `J`         | Move down (with count)                   |
+| `K`         | Move up (with count)                     |
+| `L`         | Move right (with count)                  |
+| `SHIFT+H`   | Jump to line start                       |
+| `SHIFT+L`   | Jump to line end                         |
+| `SHIFT+J`   | Move down and to line start (with count) |
+| `SHIFT+K`   | Move up and to line start (with count)   |
+| `CTRL+H`    | Ctrl left (with count)                   |
+| `CTRL+J`    | Ctrl down (with count)                   |
+| `CTRL+K`    | Ctrl up (with count)                     |
+| `CTRL+L`    | Ctrl right (with count)                  |
 
 ### Text Movement
 
-| Key                    | Description                    |
-| ---------------------- | ------------------------------ |
+| Key                  | Description                    |
+| -------------------- | ------------------------------ |
 | `B`                  | Move back word (with count)    |
 | `E`                  | Move to word end (with count)  |
 | `W`                  | Move forward word (with count) |
@@ -40,8 +40,8 @@ Basic commands required for Vim movement, navigation, operators, counts, and tex
 
 ### Line Movement
 
-| Key             | Description                        |
-| --------------- | ---------------------------------- |
+| Key           | Description                        |
+| ------------- | ---------------------------------- |
 | `SHIFT+MINUS` | Jump to first non-blank (^)        |
 | `SHIFT+6`     | Jump to first non-blank (^)        |
 | `0`           | Jump to line start or append digit |
@@ -49,8 +49,8 @@ Basic commands required for Vim movement, navigation, operators, counts, and tex
 
 ### Page/Document Movement
 
-| Key             | Description                        |
-| --------------- | ---------------------------------- |
+| Key           | Description                        |
+| ------------- | ---------------------------------- |
 | `SHIFT+G`     | Jump to document end               |
 | `SHIFT+GRAVE` | Jump to document end (~)           |
 | `CTRL+D`      | Scroll down half page (with count) |
@@ -60,18 +60,18 @@ Basic commands required for Vim movement, navigation, operators, counts, and tex
 
 ### Go Motions (g prefix)
 
-| Key         | Description                       |
-| ----------- | --------------------------------- |
-| `E`       | Move to end of previous word (ge) |
-| `SHIFT+T` | Go to previous tab (gT)           |
-| `T`       | Go to next tab (gt)               |
-| `G`       | Go to document start (gg)         |
-| `SHIFT+G` | Go to document end (G)            |
-| `H`       | Show keybindings help (gh)        |
-| `M`       | Show marks list (gm)              |
-| `S`       | Surround text with character(s) (gs)              |
-| `N`       | Edit selected text in Vim/Nvim, start in NORMAL mode (gn)              |
-| `I`       | Edit selected text in Vim/Nvim, start in INSERT mode (gm)              |
+| Key       | Description                                               |
+| --------- | --------------------------------------------------------- |
+| `E`       | Move to end of previous word (ge)                         |
+| `SHIFT+T` | Go to previous tab (gT)                                   |
+| `T`       | Go to next tab (gt)                                       |
+| `G`       | Go to document start (gg)                                 |
+| `SHIFT+G` | Go to document end (G)                                    |
+| `H`       | Show keybindings help (gh)                                |
+| `M`       | Show marks list (gm)                                      |
+| `S`       | Surround text with character(s) (gs)                      |
+| `N`       | Edit selected text in Vim/Nvim, start in NORMAL mode (gn) |
+| `I`       | Edit selected text in Vim/Nvim, start in INSERT mode (gm) |
 
 ## 🔢 Counts
 
@@ -87,27 +87,27 @@ Type numbers before motions/operators to repeat them:
 
 ### Delete
 
-| Key         | Description                            |
-| ----------- | -------------------------------------- |
-| `SHIFT+D` | Delete to line end                     |
-| `SHIFT+X` | Delete char before cursor (with count) |
-| `X`       | Delete char in front of cursor (with count)  |
-| `d` | Start d-motion (see below) |
+| Key       | Description                                 |
+| --------- | ------------------------------------------- |
+| `SHIFT+D` | Delete to line end                          |
+| `SHIFT+X` | Delete char before cursor (with count)      |
+| `X`       | Delete char in front of cursor (with count) |
+| `d`       | Start d-motion (see below)                  |
 
 ### Change (Delete and enter insert)
 
-| Key         | Description        |
-| ----------- | ------------------ |
-| `SHIFT+C` | Change to line end |
-| `c` | Start c-motion (see below) |
+| Key       | Description                |
+| --------- | -------------------------- |
+| `SHIFT+C` | Change to line end         |
+| `c`       | Start c-motion (see below) |
 
 ### Yank (Copy)
 
-| Key         | Description         |
-| ----------- | ------------------- |
-| `P`       | Paste after cursor  |
-| `SHIFT+P` | Paste before cursor |
-| `y` | Start y-motion (see below) |
+| Key       | Description                |
+| --------- | -------------------------- |
+| `P`       | Paste after cursor         |
+| `SHIFT+P` | Paste before cursor        |
+| `y`       | Start y-motion (see below) |
 
 ### Operator + Motion
 
@@ -145,8 +145,8 @@ gs<div>     - Surround highlighted word in html/xml (.e.g, <div>word</div>)
 
 ### Undo/Redo
 
-| Key        | Description |
-| ---------- | ----------- |
+| Key      | Description |
+| -------- | ----------- |
 | `U`      | Undo        |
 | `CTRL+R` | Redo        |
 
@@ -166,39 +166,71 @@ gs<div>     - Surround highlighted word in html/xml (.e.g, <div>word</div>)
 | `5r<char>` | Replace 5 characters with same character (prompts once) |
 | `R`        | Replace forward with string (prompts for text)          |
 
-#### Examples
+#### Replace Examples
 
-```
+```text
 rx              - Replace current character with 'x'
 5ra             - Replace next 5 characters with 'aaaaa'
 R → "hello"     - Replace next 5 characters with "hello"
 ```
 
+### Surround
+
+Wrap text with character pairs from normal or visual mode.
+
+| Key  | Description                      |
+| ---- | -------------------------------- |
+| `gs` | Surround word (normal mode)      |
+| `S`  | Surround selection (visual mode) |
+
+#### Surround Operations
+
+The surround feature supports:
+
+- **Single characters**: Automatically pairs brackets `( ) { } [ ] < >`
+- **Multi-character**: Supports spacing like `{ text }`
+- **HTML/XML tags**: Auto-closes tags like `<div>text</div>`
+- **Custom text**: Any character sequence
+
+#### Surround Examples
+
+```text
+gs → (           - Surround word with (word)
+gs → {           - Surround word with {word}
+gs → { ␣         - Surround word with { word }
+gs → <div>       - Surround word with <div>word</div>
+gs → **          - Surround word with **word**
+
+Visual mode:
+viwS → "         - Select word, surround with "word"
+vjjS → <p>       - Select 3 lines, surround with <p>lines</p>
+```
+
 ### Indent
 
-| Key              | Description       |
-| ---------------- | ----------------- |
+| Key            | Description       |
+| -------------- | ----------------- |
 | `SHIFT+PERIOD` | Indent line (>)   |
 | `SHIFT+COMMA`  | Unindent line (<) |
 
 ## 🔍 Find
 
-`f`, `t`, and `/` commands will open a prompt for you to type in using your `$HYPRVIM_PROMPT` (see [Configuration](#Configuration)).
+`f`, `t`, and `/` commands will open a prompt for you to type in using your `$HYPRVIM_PROMPT` (see [Configuration](#configuration)).
 
-| Key             | Description                       |
-| --------------- | --------------------------------- |
-| `SLASH` | Search forward (/)                |
+| Key           | Description                       |
+| ------------- | --------------------------------- |
+| `SLASH`       | Search forward (/)                |
 | `SHIFT+SLASH` | Search backward (?)               |
-| `SHIFT+8`    | Search selected word forward (\*)          |
-| `SHIFT+3`    | Search selected word backward              |
-| `F` | Find forward (f)                  |
-| `SHIFT+F` | Find backward (F)                 |
-| `T` | Find till forward (t)             |
-| `SHIFT+T` | Find till backward (T)            |
-| `N` | Find next match (n)               |
-| `SHIFT+N` | Find previous match (N)           |
-| `SEMICOLON` | Repeat find in same direction (;) |
-| `COMMA` | Repeat find in opposite direction |
+| `SHIFT+8`     | Search selected word forward (\*) |
+| `SHIFT+3`     | Search selected word backward     |
+| `F`           | Find forward (f)                  |
+| `SHIFT+F`     | Find backward (F)                 |
+| `T`           | Find till forward (t)             |
+| `SHIFT+T`     | Find till backward (T)            |
+| `N`           | Find next match (n)               |
+| `SHIFT+N`     | Find previous match (N)           |
+| `SEMICOLON`   | Repeat find in same direction (;) |
+| `COMMA`       | Repeat find in opposite direction |
 
 > [!NOTE]
 > These operations all rely on the application supporting [CTRL + F]. The `n` and `N` commands use [F3] and [SHIFT + F3] respectively.
