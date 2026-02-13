@@ -77,8 +77,8 @@ Select any text and then activate this keybind to send the text to Vim/Nvim. Fro
 
 | Key | Description |
 | -------------- | --------------- |
-|`$HYPRVIM_LEADER+N`|Open editor with selection in NORMAL mode|
-|`$HYPRVIM_LEADER+I`|Open editor with selection in INSERT mode|
+|`$HYPRVIM_LEADER+N` or `gn`|Open editor with selection in NORMAL mode|
+|`$HYPRVIM_LEADER+I` or `gi`|Open editor with selection in INSERT mode|
 
 ### Opening Full Vim/Neovim
 
