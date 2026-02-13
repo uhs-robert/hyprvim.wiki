@@ -17,7 +17,11 @@ But some Hyprland and Desktop-specific conveniences were added for a better expe
 - Press `y` to yank selection
 - Press `d` to delete selection
 - Press `c` to change selection (delete and enter insert)
+- Press `g` to access G-VISUAL for go commands like (`gg`, `gG`, `gs`, `gn`, and `gi`)
 - Press `ESC` to return to NORMAL mode
+
+> [!NOTE]
+> `gs` surrounds the selected text with character(s), `gn` and `gi` send the selected text to Vim/Nvim in NORMAL or INSERT mode.
 
 ## ✏️ Insert Mode
 
