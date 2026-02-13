@@ -2,9 +2,6 @@
 
 HyprVim can be customized via `~/.config/hypr/hyprvim/settings.conf`:
 
-> [!TIP]
-> Copy the [./settings.conf.example](https://github.com/uhs-robert/hyprvim/blob/main/settings.conf.example) and rename it to `settings.conf` to get started quickly. All configuration operations are explained in that file.
-
 ```bash
 ## Leader key (default: SUPER)
 $HYPRVIM_LEADER = SUPER
@@ -28,3 +25,8 @@ $HYPRVIM_MARK_NOTIFY = 1
 ## Debug mode (1 = enabled)
 $HYPRVIM_DEBUG =
 ```
+
+> [!TIP]
+> Copy the [./settings.conf.example](https://github.com/uhs-robert/hyprvim/blob/main/settings.conf.example) and rename it to `settings.conf` to get started quickly. All configuration operations are explained in that file.
+
+<div align=right><a href="https://github.com/uhs-robert/hyprvim/wiki/Basics"><i>>> Next: Go to Basics</i></a></div>
