@@ -81,3 +81,4 @@ Command mode provides powerful window management, workspace navigation, and syst
 :opacity 0.7    - Set window to 70% opacity
 :reload         - Reload Hyprland configuration
 ```
+https://github.com/uhs-robert/hyprvim/wiki/3-%E2%80%90-Advanced
