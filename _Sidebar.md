@@ -17,4 +17,7 @@
   - [Registers](Advanced#-registers)
   - [Edit Text in Vim/Nvim](Advanced#%EF%B8%8F-edit-text-in-vimnvim)
 - **[Tips & Tricks](Tips-and-Tricks)**
-  - [Example Usage](Tips-and-Tricks)
+  - [Extras](Tips-and-Tricks)
+  - [Using HyprVim Keybinds Outside Vim Modes](Tips-and-Tricks#using-hyprvim-keybinds-outside-of-vim-modes)
+  - [Combining Features](Tips-and-Tricks#combining-features)
+  - [Example Usage](Tips-and-Tricks#common-workflows)
