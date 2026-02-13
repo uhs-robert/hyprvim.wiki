@@ -215,7 +215,7 @@ Auto-detection order: rofi → wofi → tofi → fuzzel → dmenu → zenity →
 | Key                     | Description                                     |
 | ----------------------- | ----------------------------------------------- |
 | `ESC`                   | Return to NORMAL mode from any mode             |
-| `$HYPRVIM_LEADER + ESC` | Exit vim mode entirely (back to Hyprland)       |
+| `$HYPRVIM_LEADER + ESC` | Exit Vim mode entirely (back to Hyprland)       |
 | `ALT + ESC`             | Emergency exit (panic button, always available) |
 
 ---
