@@ -171,9 +171,9 @@ $HYPRVIM_PROMPT = wofi  # or rofi, tofi, fuzzel, dmenu, zenity, kdialog
 
 Auto-detection order: rofi → wofi → tofi → fuzzel → dmenu → zenity → kdialog
 
-## Edit Actions
+## 📄 Common Edit Actions
 
-### ↩️ Undo/Redo
+### Undo/Redo
 
 | Key        | Description |
 | ---------- | ----------- |
@@ -182,7 +182,7 @@ Auto-detection order: rofi → wofi → tofi → fuzzel → dmenu → zenity →
 
 **Note:** Undo/redo depends on application support for Ctrl+Z / Ctrl+Y.
 
-### 🔄 Replace
+### Replace
 
 - **R** - Replace character (r<char>)
 - **SHIFT+R** - Replace forward (R)
@@ -203,7 +203,7 @@ rx              - Replace current character with 'x'
 R → "hello"     - Replace next 5 characters with "hello"
 ```
 
-### ↹ Indent
+### Indent
 
 | Key              | Description       |
 | ---------------- | ----------------- |
