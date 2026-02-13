@@ -29,4 +29,11 @@ $HYPRVIM_DEBUG =
 > [!TIP]
 > Copy the [./settings.conf.example](https://github.com/uhs-robert/hyprvim/blob/main/settings.conf.example) and rename it to `settings.conf` to get started quickly. All configuration operations are explained in that file.
 
+## Advanced
+
+You can customize even more in the Extras!
+
+> [!NOTE]
+> See extras: [waybar hyprsubmap indicator](https://github.com/uhs-robert/hyprvim/tree/main/extras/waybar), [keyboard-driven mouse control](https://github.com/uhs-robert/hyprvim/tree/main/extras/wl-kbptr), [other hyprland submaps](https://github.com/uhs-robert/hyprvim/tree/main/extras/hyprland-basics), [web browser Vim navigation](https://github.com/uhs-robert/hyprvim/tree/main/extras/vimium), and [even more](https://github.com/uhs-robert/hyprvim/tree/main/extras).
+
 <div align=right><a href="https://github.com/uhs-robert/hyprvim/wiki/Basics"><i>>> Next: Go to Basics</i></a></div>
