@@ -21,7 +21,9 @@ But some Hyprland and Desktop-specific conveniences were added for a better expe
 - Press `ESC` to return to NORMAL mode
 
 > [!NOTE]
-> `gs` surrounds the selected text with character(s), `gn` and `gi` send the selected text to Vim/Nvim in NORMAL or INSERT mode.
+> `gs` surrounds the selected text with character(s)
+>
+> `gn` and `gi` send the selected text to Vim/Nvim in NORMAL or INSERT mode.
 
 ## ✏️ Insert Mode
 
