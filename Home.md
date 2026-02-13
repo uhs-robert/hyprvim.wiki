@@ -1,8 +1,10 @@
 # Overview
 
-**HyprVim** is a comprehensive vim-style navigation and text editing system for Hyprland. This Wiki documents all available keybindings and commands.
+**HyprVim** brings the power of Vim keybindings and motions to your entire Hyprland desktop environment.
 
-HyprVim uses Hyprland's submap system to implement vim-like modal editing globally across all applications. 
+Built on Hyprland’s native submap system, uses standard keyboard shortcut macros to emulate Vim-style navigation and text editing.
+
+This Wiki documents configuration as well as all available keybindings and commands.
 
 ## Features
 - **🚦 Vim Modes** - NORMAL, INSERT, VISUAL, V-LINE, and COMMAND modes
