@@ -68,7 +68,7 @@ Basic commands required for vim movement, navigation, and text editing.
 | **H**       | Show keybindings help (gh)        |
 | **M**       | Show marks list (gm)              |
 
-### 🔢 Counts
+## 🔢 Counts
 
 Type numbers before motions/operators to repeat them:
 
