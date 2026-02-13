@@ -10,7 +10,7 @@
 
 ### [Counts](Basics#-counts)
 
-### [Operators](Basics#-operators)
+### [Operators](Basics#%EF%B8%8F-operators)
 
 ### [Exit Vim Mode](Basics#-exiting)
 
