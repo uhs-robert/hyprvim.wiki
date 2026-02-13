@@ -145,7 +145,7 @@ yiw     - Yank inner word
 | **U**      | Undo        |
 | **CTRL+R** | Redo        |
 
-> [!NOTE:]
+> [!NOTE]
 > Undo/redo depends on application support for Ctrl+Z / Ctrl+Y.
 
 ### Replace
@@ -178,12 +178,14 @@ R → "hello"     - Replace next 5 characters with "hello"
 
 ## 🔍 Find
 
+`f`, `t`, and `/` commands will open a prompt for you to type in using your `$HYPRVIM_PROMPT` (see [Configuration](Home)).
+
 | Key             | Description                       |
 | --------------- | --------------------------------- |
 | **SLASH**       | Search forward (/)                |
 | **SHIFT+SLASH** | Search backward (?)               |
-| **SHIFT+8**     | Search word forward (\*)          |
-| **SHIFT+3**     | Search word backward              |
+| **SHIFT+8**     | Search selected word forward (\*)          |
+| **SHIFT+3**     | Search selected word backward              |
 | **F**           | Find forward (f)                  |
 | **SHIFT+F**     | Find backward (F)                 |
 | **T**           | Find till forward (t)             |
@@ -193,18 +195,8 @@ R → "hello"     - Replace next 5 characters with "hello"
 | **SEMICOLON**   | Repeat find in same direction (;) |
 | **COMMA**       | Repeat find in opposite direction |
 
-### Interactive Find Operations
-
-- `/` - Search forward (opens input dialog)
-- `?` - Search backward (opens input dialog)
-- `f` - Find character forward (opens input dialog)
-- `F` - Find character backward (opens input dialog)
-- `t` - Till character forward (opens input dialog)
-- `T` - Till character backward (opens input dialog)
-- `*` - Search forward for word under cursor
-- `#` - Search backward for word under cursor
-- `n` - Next match (in search direction)
-- `N` - Previous match (opposite direction)
+> [!NOTE]
+> These operations all rely on the application supporting [CTRL + F]. The `n` and `N` commands use [F3] and [SHIFT + F3] respectively.
 
 ### Configuration
 
