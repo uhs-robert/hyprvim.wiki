@@ -1,5 +1,5 @@
 ## Getting Started
-[Overview and Features](#Home)
+[Overview and Features](#)
 
 ## Basics / Edits
 
