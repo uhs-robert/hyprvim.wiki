@@ -1,9 +1,9 @@
 <div align=center>
-  <a href="">Getting Started</a>
+  <a href="https://github.com/uhs-robert/hyprvim/wiki/Home/">Getting Started</a>
    |
-  <a href="">Basics / Edits</a>
+  <a href="https://github.com/uhs-robert/hyprvim/wiki/Basics/">Basics / Edits</a>
    |
-  <a href="">Modes</a>
+  <a href="https://github.com/uhs-robert/hyprvim/wiki/Modes/">Modes</a>
    |
-  <a href="">Advanced</a>
+  <a href="https://github.com/uhs-robert/hyprvim/wiki/Advanced/">Advanced</a>
 </div
