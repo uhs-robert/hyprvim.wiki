@@ -12,7 +12,7 @@
 
 ### [Operators](Basics#%EF%B8%8F-operators)
 
-### [Common Edit Actions (Undo / Replace / Indent)](Basics#-common-edit-actions)
+### [Common Edit Actions](Basics#-common-edit-actions)
 
 ### [Find](Basics#-find)
 
@@ -27,5 +27,11 @@
 ### [Command Mode](Modes#%EF%B8%8F-command-mode)
 
 ## Advanced
+
+### [Marks](Advanced)
+
+### [Registers](Advanced#-registers)
+
+### [Edit Text in Vim/Nvim](Advanced#%EF%B8%8F-edit-text-in-vimnvim)
 
 ## Tips & Tricks
