@@ -2,7 +2,7 @@
 
 The which-key HUD displays available keybindings for the current submap, including their descriptions. It requires `eww` and `socat`.
 
-<https://github.com/user-attachments/assets/0087e63e-a93c-4842-8e23-926d3f916814>
+<https://github.com/user-attachments/assets/7fdb5c63-48a5-4f8f-9280-0da408503d6e>
 
 <p align=center><i>It works for HyprVim submaps and your submaps too.</i></p>
 
