@@ -17,6 +17,7 @@
   - [Marks](Advanced)
   - [Registers](Advanced#-registers)
   - [Edit Text in Vim/Nvim](Advanced#%EF%B8%8F-edit-text-in-vimnvim)
+  - [WhichKey](WhichKey)
 - **[Tips & Tricks](Tips-and-Tricks)**
   - [Extras](Tips-and-Tricks)
   - [Using HyprVim Keybinds Outside Vim Modes](Tips-and-Tricks#using-hyprvim-keybinds-outside-of-vim-modes)
