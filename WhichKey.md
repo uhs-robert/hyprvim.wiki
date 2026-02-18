@@ -39,22 +39,24 @@ bindd = , H, Move left, exec, $HYPRVIM_MOTION "shift, Left"
 bindd = , J, Move down, exec, $HYPRVIM_MOTION "shift, Down"
 ```
 
+> [!TIP]
+> Use `bindd` to binds for them to appear in WhichKey. Don't to exclude them.
+
 Descriptions starting with `+` are rendered in a distinct color to indicate submap transitions:
 
 ```bash
 bindd = , D, +Delete, exec, hyprctl dispatch submap D-MOTION
 ```
 
-> [!NOTE]
-> For example, in HyprVim count/digit accumulation bindings are plain `bind` so they stay out of the HUD.
-
 ### Overflow handling
 
 If the HUD would overflow the screen height, it automatically switches to a multi-column centered layout with items truncated.
 
-However there is still a vertical limit to every monitor and every monitor is different.
+However there is still a vertical limit to every monitor and each monitor is different.
 
-For your own bindings, consider whether WhichKey should be shown by default and whether every binding _needs_ a description to trim content.
+For your own bindings, consider whether WhichKey should be shown by default.
+
+Also consider whether every binding _needs_ a description to trim content. Sometimes less is more.
 
 ## 🎨 Customizing Theme
 
