@@ -1,12 +1,21 @@
 ## 🛟 WhichKey
 
-The which-key HUD displays available keybindings for the current submap, including their descriptions. It requires `eww` and `socat`.
+The which-key HUD displays available keybindings for the current submap, including their descriptions.
 
 <https://github.com/user-attachments/assets/7fdb5c63-48a5-4f8f-9280-0da408503d6e>
 
-<p align=center><i>It works for HyprVim submaps and your submaps too.</i></p>
+<p align=center><i>It works for HyprVim submaps and yours too.</i></p>
 
 ## ⚙️ Configuration
+
+### Requirements
+
+| Tool | Description |
+| ----- | ----------- |
+| [eww](https://github.com/elkowar/eww) | Widget system used to render the which-key HUD overlay |
+| `socat` | Connects to Hyprland's socket2 to listen for submap change events |
+
+### Setup
 
 Enable and configure it in `settings.conf`:
 
