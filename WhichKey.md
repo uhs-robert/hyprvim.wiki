@@ -7,7 +7,7 @@ It works for submaps in HyprVim and your submaps as well!
 Enable and configure it in `settings.conf`:
 
 ```bash
-$HYPRVIM_WHICH_KEY_ENABLED  = 1             # enable the HUD (enabled by default)
+$HYPRVIM_WHICH_KEY_ENABLED  = 1             # enable the HUD (disabled by default)
 $HYPRVIM_WHICH_KEY_POSITION = bottom-right  # bottom-right | bottom-center | top-center | bottom-left | top-right | top-left | center
 ```
 
