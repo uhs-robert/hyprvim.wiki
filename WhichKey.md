@@ -15,7 +15,7 @@ $HYPRVIM_WHICH_KEY_ENABLED  = 1             # enable the HUD (disable by leaving
 $HYPRVIM_WHICH_KEY_POSITION = bottom-right  # bottom-right | bottom-center | top-center | bottom-left | top-right | top-left | center
 ```
 
-The HUD auto-shows when entering any transient submap and can be toggled manually with `?` from any mode. To control which submaps auto-show:
+The HUD auto-shows when entering any transient submap and can be toggled manually with `SPACE` from any mode. To control which submaps auto-show:
 
 ```bash
 $HYPRVIM_WHICHKEY_AUTO_SHOW_DENY  = NORMAL,VISUAL,V-LINE  # never auto-show for these
@@ -27,7 +27,7 @@ $HYPRVIM_WHICHKEY_AUTO_SHOW_ALLOW =                       # force auto-show even
 
 ## ⚡️ Usage
 
-The HUD auto-shows when you enter a submap, then hides when you leave. Press `?` from any mode to toggle it manually at any time.
+The HUD auto-shows when you enter a submap, then hides when you leave. Press `SPACE` from any mode to toggle it manually at any time.
 
 **Only bindings with a description appear.** For a bind to appear in WhichKey, you need to use `bindd` to add a description:
 
@@ -95,13 +95,19 @@ Then add your overrides:
 // whichkey.scss
 
 // Rounder corners
-.wk { border-radius: 16px; }
+.wk {
+  border-radius: 16px;
+}
 
 // Tighter padding
-.wk { padding: 6px 10px; }
+.wk {
+  padding: 6px 10px;
+}
 
 // Custom key label color
-.wk-key { color: $accent; }
+.wk-key {
+  color: $accent;
+}
 ```
 
 All variables from `theme.conf` are available in `whichkey.scss`. The file is gitignored so your changes won't conflict with upstream updates.
@@ -113,20 +119,21 @@ You can call `whichkey-render.sh` from your own Hyprland submaps, just do so aft
 It reads live bindings from `hyprctl binds`, so it works for any submap defined anywhere in your config.
 
 ```bash
-# Toggle for whatever submap is currently active (what ? uses internally)
-bind = SHIFT, SLASH, exec, $HYPRVIM_WHICH_KEY info
+# Toggle for whatever submap is currently active (what SPACE uses internally)
+bind = $HYPRVIM_LEADER SHIFT, SLASH, exec, $HYPRVIM_WHICH_KEY info
 
 # Show for a specific submap by name
-bind = SHIFT, SLASH, exec, $HYPRVIM_WHICH_KEY MySubmap
+bind = $HYPRVIM_LEADER SHIFT, SLASH, exec, $HYPRVIM_WHICH_KEY MySubmap
 
 # Dismiss the HUD
-bind = ESCAPE, exec, $HYPRVIM_WHICH_KEY --close
+bind = ESCAPE, submap, reset
+bind = BackSpace, exec, $HYPRVIM_WHICH_KEY --close
 
 # Skip auto-show for the next submap entry
-bind = , X, exec, $HYPRVIM_WHICH_KEY --skip; hyprctl dispatch submap MySubmap
+bind = $HYPRVIM_LEADER, X, exec, $HYPRVIM_WHICH_KEY --skip; hyprctl dispatch submap MySubmap
 
 # Override the show delay (ms) for the next submap entry
-bind = , X, exec, $HYPRVIM_WHICH_KEY --delay=500; hyprctl dispatch submap MySubmap
+bind = $HYPRVIM_LEADER, X, exec, $HYPRVIM_WHICH_KEY --delay=500; hyprctl dispatch submap MySubmap
 ```
 
 <!-- Page Nav -->
