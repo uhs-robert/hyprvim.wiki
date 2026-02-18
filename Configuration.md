@@ -31,17 +31,23 @@ $HYPRVIM_DEBUG =
 
 ## Advanced
 
-You can customize even more in [the extras](https://github.com/uhs-robert/hyprvim/tree/main/extras):
+### WhichKey
 
-> [!NOTE]
-> [Waybar Hyprsubmap Indicator](https://github.com/uhs-robert/hyprvim/tree/main/extras/waybar)
->
-> [Keyboard-driven Mouse Control](https://github.com/uhs-robert/hyprvim/tree/main/extras/wl-kbptr)
->
-> [Other Hyprland Submaps](https://github.com/uhs-robert/hyprvim/tree/main/extras/hyprland-basics)
->
-> [Web Browser Vim Navigation](https://github.com/uhs-robert/hyprvim/tree/main/extras/vimium)
->
-> And more...
+HyprVim does not enable WhichKey by default. You will need to enable it: [WhichKey Wiki](https://github.com/uhs-robert/hyprvim/wiki/WhichKey)
+
+### Mode Indicator
+
+HyprVim does not ship a mode indicator. You may use the one provided by Waybar: [Waybar Hyprsubmap Indicator](https://github.com/uhs-robert/hyprvim/tree/main/extras/waybar)
+
+### Extras
+HyprVim offers additional configurations and optional enhancements for a global Vim experience in the extras.
+
+Some of the **must have** optionals include:
+- [More Hyprland Submaps](https://github.com/uhs-robert/hyprvim/tree/main/extras/hyprland-basics) 
+- [Keyboard-driven Mouse Control](https://github.com/uhs-robert/hyprvim/tree/main/extras/wl-kbptr)
+- [Web Browser Vim Navigation](https://github.com/uhs-robert/hyprvim/tree/main/extras/vimium)
+
+If those catch your interest, be sure to check out [all the extras](https://github.com/uhs-robert/hyprvim/tree/main/extras) as well.
+
 
 <div align=right><a href="https://github.com/uhs-robert/hyprvim/wiki/Basics"><i>>> Next: Go to Basics</i></a></div>
