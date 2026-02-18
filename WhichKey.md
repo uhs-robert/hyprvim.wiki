@@ -1,6 +1,8 @@
-## 🛟 Which-Key HUD
+## 🛟 WhichKey
 
 The which-key HUD displays available keybindings for the current submap. It requires `eww` and `socat`.
+
+It works for submaps in HyprVim and your submaps as well!
 
 Enable and configure it in `settings.conf`:
 
@@ -17,7 +19,7 @@ $HYPRVIM_WHICHKEY_AUTO_SHOW_ALLOW =                       # force auto-show even
 ```
 
 > [!TIP]
-> The HUD will autoshow for your defined submap too. You can add any submaps to the DENY list to prevent this.
+> If you don't want whichkey to autoshow for some of your submaps, add them to the DENY list in your settings.
 
 <!-- Page Nav -->
 <div align=right><a href="https://github.com/uhs-robert/hyprvim/wiki/Tips-and-Tricks"><i><b>>> Next: Go to Tips and Tricks</b></i></a></div>
