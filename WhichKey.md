@@ -18,3 +18,7 @@ $HYPRVIM_WHICHKEY_AUTO_SHOW_ALLOW =                       # force auto-show even
 
 > [!TIP]
 > The HUD will autoshow for your defined submap too. You can add any submaps to the DENY list to prevent this.
+
+<!-- Page Nav -->
+<div align=right><a href="https://github.com/uhs-robert/hyprvim/wiki/Tips-and-Tricks"><i><b>>> Next: Go to Tips and Tricks</b></i></a></div>
+<!-- Page Nav -->
