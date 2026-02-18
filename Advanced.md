@@ -104,5 +104,5 @@ You can manually invoke this script outside of HyprVim. See [hyprland basics for
 - `--insert-mode` - Start the editor in INSERT mode instead of NORMAL mode
 
 <!-- Page Nav -->
-<div align=right><a href="https://github.com/uhs-robert/hyprvim/wiki/Tips-and-Tricks"><i><b>>> Next: Go to Tips and Tricks</b></i></a></div>
+<div align=right><a href="https://github.com/uhs-robert/hyprvim/wiki/WhichKey"><i><b>>> Next: Go to WhichKey</b></i></a></div>
 <!-- Page Nav -->
