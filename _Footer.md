@@ -9,5 +9,7 @@
    |
   <a href="https://github.com/uhs-robert/hyprvim/wiki/Advanced">Advanced</a>
    |
+  <a href="https://github.com/uhs-robert/hyprvim/wiki/WhichKey">WhichKey</a>
+   |
   <a href="https://github.com/uhs-robert/hyprvim/wiki/Tips-and-Tricks">Tips & Tricks</a>
 </div
