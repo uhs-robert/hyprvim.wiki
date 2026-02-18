@@ -1,8 +1,12 @@
 ## 🛟 WhichKey
 
-The which-key HUD displays available keybindings for the current submap as well as their descriptions. It requires `eww` and `socat`.
+The which-key HUD displays available keybindings for the current submap, including their descriptions. It requires `eww` and `socat`.
 
-It works for submaps in HyprVim and your submaps as well.
+<https://github.com/user-attachments/assets/0087e63e-a93c-4842-8e23-926d3f916814>
+
+<p align=center><i>It works for HyprVim submaps and your submaps too.</i></p>
+
+## ⚙️ Configuration
 
 Enable and configure it in `settings.conf`:
 
